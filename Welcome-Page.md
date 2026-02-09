@@ -2,18 +2,24 @@
 title: "{Welcome Page}"
 ---
  
-## Introduction
+## ReLIFE Project
  
 Write your content here
  
 **[Go To Top](#top)**
  
-## Sections
+## ReLIFE Tool
  
 Write your content here
  
 **[Go To Top](#top)**
+
+## ReLIFE Wiki
  
+Write your content here
+ 
+**[Go To Top](#top)**
+
 ## How To Cite
  
 Write your content here
