@@ -8,9 +8,39 @@ Write your content here
  
 **[Go To Top](#top)**
  
-## Sections
+## Methodology
  
 Write your content here
+ 
+**[Go To Top](#top)**
+
+## Input
+ 
+Write your content here
+ 
+**[Go To Top](#top)**
+
+## Output
+ 
+Write your content here
+ 
+**[Go To Top](#top)**
+
+## Sample Run
+ 
+Write your content here
+ 
+**[Go To Top](#top)**
+
+## Steps
+ 
+Write your content here
+ 
+**[Go To Top](#top)**
+
+## Repository 
+ 
+Link to GitHub Repository
  
 **[Go To Top](#top)**
  
