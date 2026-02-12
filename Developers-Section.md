@@ -1,5 +1,5 @@
 ---
-title: "{?}"
+title: "{Editing Developers Section}"
 ---
  
 ## Introduction
