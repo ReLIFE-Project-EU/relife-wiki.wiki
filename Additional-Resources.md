@@ -3,15 +3,39 @@ title: "{Additional Resources}"
 ---
  
 ## Introduction
- 
+
 Write your content here
- 
+
 **[Go To Top](#top)**
- 
-## Sections
- 
+
+## Related Publications
+
 Write your content here
- 
+
+**[Go To Top](#top)**
+
+## External Datasets
+
+Write your content here
+
+**[Go To Top](#top)**
+
+## Standards & Regulations
+
+Write your content here
+
+**[Go To Top](#top)**
+
+## Glossary
+
+Write your content here
+
+**[Go To Top](#top)**
+
+## Frequently Asked Questions
+
+Write your content here
+
 **[Go To Top](#top)**
  
 ## How To Cite
