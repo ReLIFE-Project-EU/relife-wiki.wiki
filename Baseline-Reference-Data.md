@@ -4,26 +4,28 @@ title: "{Baseline Reference Data}"
  
 ## Introduction
  
-Compiled datasets describing the building stock, technologies, climate indicators, and typical energy use are updated infrequently and used as the platform’s starting point.
+This section covers pre-compiled datasets on building stock, technologies, climate indicators, and typical energy use. These datasets are updated infrequently and serve as the platform's starting point.
  
 **[Go To Top](#top)**
  
 ## Sections
  
-**Building stock:** This data describes the building stock of the 27 EU Member States. The buildings of each Member State are categorized into the following sets and subsets:
+### Building stock  
+This dataset describes the building stock of the 27 EU Member States. Buildings in each Member State are categorized into the following types and subtypes:
 * Residential buildings
-> * Single-family-terraced houses
-> * Multifamily houses
-> * Apartment blocks
-*Service buildings
-> * Offices
-> * Trade
-> * Education
-> * Health
-> * Hotels and restaurants
-> * Other non-residential buildings
+  * Single-family and terraced houses
+  * Multifamily houses
+  * Apartment blocks
 
-For all of these building categories, 7 age classes are considered:
+* Service buildings
+  * Offices
+  * Trade
+  * Education
+  * Health
+  * Hotels and restaurants
+  * Other non-residential buildings
+
+For all these building categories, 7 age classes are considered:
 * Before 1945
 * 1945 – 1969
 * 1970 – 1979
@@ -32,19 +34,21 @@ For all of these building categories, 7 age classes are considered:
 * 2000 – 2010 
 * 2011 – 2023
 
-Each set of buildings (for example: Austria, Multifamily houses built from 1970 to 1979) is described through 65 parameters encompassing their area and volume, building materials, thermal properties, and energy demand for space heating, cooling, and domestic hot water, occupation, and ownership status.
+Each building set (e.g., Austrian multifamily houses built between 1970 and 1979) is characterized by 65 parameters covering area and volume, building materials, thermal properties, energy demand for space heating, cooling, and domestic hot water, as well as occupation and ownership status.
 
-**CAPEX:** Investment cost for 10 energy renovation measures across all 27 EU Member States:
+### CAPEX  
+Investment costs for energy renovation measures across all 27 EU Member States:
 * Wall insulation
 * Roof insulation
 * Floor insulation
-* Windows replacement
+* Window replacement
 * Heat pump installation
 * Condensing boiler installation
 * PV system installation
 * Solar thermal panels installation
 
-**OPEX:** Will be added later 
+### OPEX  
+To be added.
 
  
 **[Go To Top](#top)**
