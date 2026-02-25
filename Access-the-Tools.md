@@ -8,21 +8,21 @@ The ReLIFE platform offers three web-based tools for building energy renovation 
 
 | Tool                                   | Target Audience                                   | Best For                                     | Details          |
 | -------------------------------------- | ------------------------------------------------- | -------------------------------------------- | ---------------- |
-| **Home Renovation Assistant (HRA)**    | Homeowners, tenants, small building owners        | Simplified guidance for a single property    | [Tool 1](Tool-1) |
-| **Portfolio Renovation Advisor (PRA)** | Financial institutions, ESCOs, large-scale owners | Financial analysis across multiple buildings | [Tool 2](Tool-2) |
-| **Renovation Strategy Explorer (RSE)** | Policymakers, urban planners, researchers         | Regional/national renovation strategies      | [Tool 3](Tool-3) |
+| **Home Renovation Assistant (HRA)**    | Homeowners, tenants, small building owners        | Simplified guidance for a single property    | [Details](Tool-1) |
+| **Portfolio Renovation Advisor (PRA)** | Financial institutions, ESCOs, large-scale owners | Financial analysis across multiple buildings | [Details](Tool-2) |
+| **Renovation Strategy Explorer (RSE)** | Policymakers, urban planners, researchers         | Regional/national renovation strategies      | [Details](Tool-3) |
 
 ## Accessing the Platform
 
 The platform is web-based and works in any modern browser. No installation is required.
 
-To get started:
+The current public early-development instance of the ReLIFE Web UI is available at:
 
-1. Visit the ReLIFE platform website
-2. Create an account or log in with existing credentials
-3. A single account gives you access to all three tools
+**https://relife.test.ctic.es/**
 
-For details on accounts, roles, and permissions, see [User Account Functionalities](User-Account-Functionalities).
+To get started, simply open the link above in your browser. No account or installation is required — all core functionality is available anonymously.
 
-> [!NOTE]
-> The platform is in active development. Access procedures and available features may change. Check back for updates.
+Optionally, registered accounts unlock additional features such as saving your work and exporting reports. For details, see [User Account Functionalities](User-Account-Functionalities).
+
+> [!WARNING]
+> This is an early-development instance intended for testing and evaluation. Data, features, and availability may change without notice.

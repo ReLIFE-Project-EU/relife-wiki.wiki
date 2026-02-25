@@ -18,11 +18,11 @@
  
 ### ReLIFE Tools
 
-* [Tool 1](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Tool-1)
+* [Home Renovation Assistant (HRA)](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Tool-1)
 
-* [Tool 2](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Tool-2)
+* [Portfolio Renovation Advisor (PRA)](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Tool-2)
 
-* [Tool 3](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Tool-3)
+* [Renovation Strategy Explorer (RSE)](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Tool-3)
 
 * [Additional Resources](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Additional-Resources)
  

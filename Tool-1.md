@@ -1,4 +1,4 @@
-# Tool 1
+# Home Renovation Assistant (HRA)
 
 ## Introduction
  

@@ -1,4 +1,4 @@
-# Tool 3
+# Renovation Strategy Explorer (RSE)
 
 ## Introduction
  
