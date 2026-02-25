@@ -1,63 +1,41 @@
 ---
 title: "{User Account Functionalities}"
 ---
- 
+
 ## Introduction
- 
-Write your content here
- 
-**[Go To Top](#top)**
- 
-## Sections
- 
-Write your content here
- 
-**[Go To Top](#top)**
 
-## User Interface
- 
-Write your content here
- 
-**[Go To Top](#top)**
- 
-## Workflow
- 
-Write your content here
- 
-**[Go To Top](#top)**
+The ReLIFE tools are designed to be accessible without an account. All core functionality is available anonymously, so you can start exploring renovation scenarios right away.
 
-## User Account
- 
-Write your content here
- 
-**[Go To Top](#top)**
+User accounts are optional and provide access to additional features such as saving your work and exporting reports.
 
-## Data Upload/Export
- 
-Write your content here
- 
-**[Go To Top](#top)**
+> [!NOTE]
+> During early development, account creation is invite-only and managed by the ReLIFE admin team. Self-registration will be available in a future release. If you need an account, contact the project team.
 
-## How To Cite
- 
-Write your content here
- 
-**[Go To Top](#top)**
+## Using the Tools Without an Account
 
-## Authors And Reviewers
- 
-Write your content here
- 
-**[Go To Top](#top)**
+All three tools (HRA, PRA, and RSE) can be used anonymously through a web browser. No registration or installation is required. Anonymous users have access to the full analysis workflow, including building input, simulation, and results.
 
-## License
- 
-Write your content here
- 
-**[Go To Top](#top)**
- 
-## Acknowledgement
- 
-Write your content here
- 
-**[Go To Top](#top)**
+## Registered Accounts
+
+Registered accounts unlock additional capabilities beyond the anonymous experience. These are planned to include features such as saving analyses, managing data uploads, and exporting detailed reports.
+
+## Planned Account Features
+
+The following features are planned for registered users but are not yet available:
+
+- **Job history**: Review past submissions and retrieve previous results.
+- **Data management**: Upload building datasets and manage saved inputs.
+- **Report export**: Generate and download reports from completed analyses.
+- **Roles and permissions**: Role-based access for different levels of platform functionality.
+
+These features will be documented here as they become available.
+
+## Privacy and Data Protection
+
+The platform follows GDPR requirements and privacy-by-design principles:
+
+- **Data minimization**: Only data necessary for the platform's services is collected.
+- **Consent management**: Your consent is required before data is used for purposes beyond core services.
+- **Anonymization**: Personal data is anonymized or pseudonymized where applicable.
+- **Data retention**: Data is kept only as long as needed. You can request deletion of your account and associated data.
+- **Transparency**: The platform documents what data is collected, how it is used, and how you can exercise your data rights.
