@@ -1,5 +1,5 @@
 ### Home
-* [Home Page](https://github.com/ReLIFE-Project/.github/wiki)
+* [Home Page](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki)
 
 ### Wiki introduction
 * [Welcome Page](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Welcome-Page)
