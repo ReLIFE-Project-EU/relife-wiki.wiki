@@ -1,9 +1,5 @@
 # Welcome to the ReLIFE Wiki 👋
 
-[Read Wiki](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Welcome-Page) | [Edit Wiki](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki)
-
-# Table of Contents
-
 ## 📚 Wiki Introduction
 
 * [Welcome Page](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Welcome-Page)
