@@ -1,12 +1,8 @@
-Welcome to the ReLIFE wiki 👋
+# Welcome to the ReLIFE Wiki 👋
 
-[Read Wiki](link to welcome-page-introduction-to-the-relife-project/){ .md-button .md-button--primary } [Edit Wiki](https://github.com/ReLIFE-project/wiki/wiki){ .md-button .md-button--primary }  
+[Read Wiki](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Welcome-Page) | [Edit Wiki](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki)
 
-[Read Wiki]: (link to the welcome page)  
-[Edit Wiki]: (https://github.com/ReLIFE-Project-EU/relife-wiki/wiki)  
-
-# Table of Contents  
-
+# Table of Contents
 
 ## 📚 Wiki Introduction
 
