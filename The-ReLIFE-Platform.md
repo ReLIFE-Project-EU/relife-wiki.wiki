@@ -1,6 +1,4 @@
----
-title: "{The ReLIFE Platform}"
----
+# The ReLIFE Platform
 
 ## Introduction
 

@@ -1,6 +1,4 @@
----
-title: "{Access the Tools}"
----
+# Access the Tools
 
 ## Introduction
 

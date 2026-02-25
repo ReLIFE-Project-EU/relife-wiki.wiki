@@ -1,7 +1,5 @@
----
-title: "{Tool 1}"
----
- 
+# Tool 3
+
 ## Introduction
  
 Write your content here

@@ -1,7 +1,5 @@
----
-title: "{Additional Resources}"
----
- 
+# Additional Resources
+
 ## Introduction
 
 Write your content here

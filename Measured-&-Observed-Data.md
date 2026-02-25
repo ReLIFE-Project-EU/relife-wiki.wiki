@@ -1,7 +1,5 @@
----
-title: "{Measured & Observed Data}"
----
- 
+# Measured & Observed Data
+
 ## Introduction
  
 This section covers time- and event-sensitive data from sensing and metering, used to validate the baseline, detect renovations, and fill gaps with empirical evidence.

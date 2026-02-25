@@ -1,7 +1,5 @@
----
-title: "{Editing Developers Section}"
----
- 
+# Developers Section
+
 ## Introduction
  
 Write your content here

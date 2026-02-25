@@ -1,7 +1,5 @@
----
-title: "{Training Material}"
----
- 
+# Training Material
+
 ## Introduction
  
 Write your content here

@@ -1,7 +1,5 @@
----
-title: "{Baseline Reference Data}"
----
- 
+# Baseline Reference Data
+
 ## Introduction
  
 This section covers pre-compiled datasets on building stock, technologies, climate indicators, and typical energy use. These datasets are updated infrequently and serve as the platform's starting point.

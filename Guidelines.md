@@ -1,7 +1,5 @@
----
-title: "{Guidelines}"
----
- 
+# Guidelines
+
 ## Introduction
  
 Write your content here

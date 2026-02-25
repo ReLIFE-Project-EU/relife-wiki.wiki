@@ -1,7 +1,5 @@
----
-title: "{Welcome Page}"
----
- 
+# Welcome Page
+
 ## ReLIFE Project
  
 Write your content here

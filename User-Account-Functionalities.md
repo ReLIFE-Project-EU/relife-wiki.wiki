@@ -1,6 +1,4 @@
----
-title: "{User Account Functionalities}"
----
+# User Account Functionalities
 
 ## Introduction
 
