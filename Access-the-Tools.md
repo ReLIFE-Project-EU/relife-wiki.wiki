@@ -20,9 +20,9 @@ The current public early-development instance of the ReLIFE Web UI is available 
 
 **https://relife.test.ctic.es/**
 
-To get started, simply open the link above in your browser. No account or installation is required — all core functionality is available anonymously.
+To get started, simply open the link above in your browser. No installation is required, and the core analysis tools (HRA, PRA, RSE) are available without an account.
 
-Optionally, registered accounts unlock additional features such as saving your work and exporting reports. For details, see [User Account Functionalities](User-Account-Functionalities).
+Some features, such as portfolio data management, require authentication. Registered accounts also unlock additional capabilities as they become available. For details, see [User Account Functionalities](User-Account-Functionalities).
 
 > [!WARNING]
 > This is an early-development instance intended for testing and evaluation. Data, features, and availability may change without notice.

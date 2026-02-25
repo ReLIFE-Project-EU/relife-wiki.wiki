@@ -1,67 +1,119 @@
 # Portfolio Renovation Advisor (PRA)
 
 ## Introduction
- 
-Write your content here
- 
-**[Go To Top](#top)**
- 
-## Methodology
- 
-Write your content here
- 
-**[Go To Top](#top)**
+
+The Portfolio Renovation Advisor (PRA) is the ReLIFE tool for financial institutions, ESCOs, and large-scale building owners who need portfolio-level renovation analysis.
+
+This tool is aimed at users who need to evaluate many buildings together, not just one property at a time. It helps you organize a building portfolio, apply renovation and financing assumptions, and compare results across buildings so you can identify where to focus investment effort first.
+
+In practice, the PRA supports decisions such as: Which buildings in the portfolio should be prioritized? Which renovation options look more attractive under current assumptions? How do financing choices affect portfolio-level outcomes? It is intended to support screening and prioritization before deeper project-by-project due diligence.
+
+The current web UI provides a working PRA flow, but some advanced features from the target design are still in progress.
+
+> [!NOTE]
+> Current runtime behavior: the PRA uses real Forecasting and Financial integrations for portfolio analysis, while Technical API integration is not yet part of the active analysis path.
+
+## Current Implementation Snapshot
+
+| Area                                  | Current status                                 |
+| ------------------------------------- | ---------------------------------------------- |
+| PRA workflow                          | Available as a 4-step wizard                   |
+| Portfolio input                       | CSV import and manual entry supported          |
+| Forecasting integration               | Implemented in the portfolio analysis flow     |
+| Financial integration                 | Implemented in the portfolio analysis flow     |
+| Technical API integration             | Not used in the current PRA analysis runtime   |
+| MCDA / ranking backend integration    | Not wired to Technical API in current runtime  |
+| Renovation measure simulation support | Partial (same backend limitations as HRA path) |
+
+## Methodology (Current Runtime Workflow)
+
+The PRA currently follows a four-step wizard:
+
+```mermaid
+flowchart LR
+    A["Step 1<br/>Building Portfolio"] --> B["Step 2<br/>Energy & Renovation"]
+    B --> C["Step 3<br/>Financing"]
+    C --> D["Step 4<br/>Results"]
+```
+
+1. **Building Portfolio**: Add buildings by CSV import or manual entry.
+2. **Energy & Renovation**: Select renovation measures to evaluate across the portfolio.
+3. **Financing**: Select a financing scheme and configure financial parameters.
+4. **Results**: Run the portfolio analysis and review per-building and aggregated outputs.
+
+> [!IMPORTANT]
+> The current PRA analysis path does not call the Technical API. Any ranking/decision-support behavior exposed in the UI should be treated as interim until the Technical-service integration is completed.
 
 ## Input
- 
-Write your content here
- 
-**[Go To Top](#top)**
+
+### Building Portfolio Input Methods
+
+| Input method     | Current behavior                                        |
+| ---------------- | ------------------------------------------------------- |
+| **CSV Import**   | Upload a CSV file and validate rows in the PRA workflow |
+| **Manual Entry** | Add buildings one by one in the UI                      |
+
+### CSV Format (Current Parser Schema)
+
+The current PRA CSV parser expects these required columns:
+
+| Required column     | Description                  |
+| ------------------- | ---------------------------- |
+| `building_name`     | Building identifier          |
+| `lat`               | Latitude                     |
+| `lng`               | Longitude                    |
+| `category`          | Building category / typology |
+| `country`           | Country                      |
+| `floor_area`        | Floor area                   |
+| `construction_year` | Construction year            |
+| `number_of_floors`  | Number of floors             |
+| `property_type`     | Property type                |
+
+Optional columns currently recognized:
+
+- `archetype_name`
+- `floor_number`
+- `capex`
+- `annual_maintenance_cost`
+
+> [!NOTE]
+> CSV validation rules and supported columns may change as the PRA data model evolves.
+
+### Financing Schemes (Current UI Status)
+
+| Scheme      | Current UI status | Notes                                                     |
+| ----------- | ----------------- | --------------------------------------------------------- |
+| **Equity**  | Available         | Self-funded renovation                                    |
+| **Debt**    | Available         | Loan-financed renovation with configurable loan terms     |
+| **EPC**     | Coming Soon       | Displayed in UI but not currently selectable for analysis |
+| **Leasing** | Coming Soon       | Displayed in UI but not currently selectable for analysis |
+| **PPA**     | Coming Soon       | Displayed in UI but not currently selectable for analysis |
 
 ## Output
- 
-Write your content here
- 
-**[Go To Top](#top)**
 
-## Sample Run
- 
-Write your content here
- 
-**[Go To Top](#top)**
+The PRA currently provides portfolio analysis outputs based on the active Forecasting and Financial integrations.
 
-## Steps
- 
-Write your content here
- 
-**[Go To Top](#top)**
+| Output                                      | Current status                      |
+| ------------------------------------------- | ----------------------------------- |
+| Per-building energy results                 | Available                           |
+| Portfolio progress tracking during analysis | Available                           |
+| Financial indicators and risk outputs       | Available                           |
+| Portfolio summary / comparison outputs      | Available                           |
+| Technical-service-backed MCDA ranking       | Not yet implemented in runtime path |
 
-## Repository 
- 
-Link to GitHub Repository
- 
-**[Go To Top](#top)**
- 
-## How To Cite
- 
-Write your content here
- 
-**[Go To Top](#top)**
- 
-## Authors And Reviewers
- 
-Write your content here
- 
-**[Go To Top](#top)**
- 
-## License
- 
-Write your content here
- 
-**[Go To Top](#top)**
- 
-## Acknowledgement
- 
-Write your content here
- 
-**[Go To Top](#top)**
+## Current Limitations (Important)
+
+- The Technical API is not currently called by the PRA portfolio analysis runtime.
+- Renovation simulation support is partial in the current Forecasting API path (the UI includes warnings about limited measure support).
+- Some financing schemes are visible but marked as "Coming Soon" and are not yet supported.
+
+## Steps (How to Use the Current PRA)
+
+1. **Building Portfolio**: Import a CSV or add buildings manually.
+2. **Energy & Renovation**: Select the currently supported renovation measures to analyze.
+3. **Financing**: Choose an available financing scheme (currently Equity or Debt) and configure the required parameters.
+4. **Results**: Run the analysis and review per-building and portfolio-level outputs.
+
+## Planned Enhancements
+
+The PRA target design includes fuller Technical-service integration (including MCDA-oriented outputs) and expanded financing modes. These remain planned and are subject to change during development.

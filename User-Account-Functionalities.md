@@ -15,14 +15,19 @@ All three tools (HRA, PRA, and RSE) can be used anonymously through a web browse
 
 ## Registered Accounts
 
-Registered accounts unlock additional capabilities beyond the anonymous experience. These are planned to include features such as saving analyses, managing data uploads, and exporting detailed reports.
+Registered accounts unlock additional capabilities beyond the anonymous experience. Authentication uses Single Sign-On (SSO) via Keycloak, integrated through the platform's identity layer.
 
-## Planned Account Features
+### Available Account Features
+
+The following features are currently available to registered users:
+
+- **My Portfolios**: Upload CSV files containing building data, organize them into portfolios, and use them in the Portfolio Renovation Advisor. This feature is accessible from the user menu after signing in.
+
+### Planned Account Features
 
 The following features are planned for registered users but are not yet available:
 
 - **Job history**: Review past submissions and retrieve previous results.
-- **Data management**: Upload building datasets and manage saved inputs.
 - **Report export**: Generate and download reports from completed analyses.
 - **Roles and permissions**: Role-based access for different levels of platform functionality.
 
