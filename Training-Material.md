@@ -1,12 +1,36 @@
 # Training Material
 
-## Introduction
+## Introduction  
  
 Write your content here
  
 **[Go To Top](#top)**
  
-## Sections
+## ReLIFE Wiki
+ 
+Write your content here
+ 
+**[Go To Top](#top)**  
+
+## ReLIFE User Manual
+ 
+Write your content here
+ 
+**[Go To Top](#top)**
+
+## ReLIFE Tutorials
+ 
+Write your content here
+ 
+**[Go To Top](#top)**
+
+## Training events
+ 
+Write your content here
+ 
+**[Go To Top](#top)**
+
+## Feedback
  
 Write your content here
  
