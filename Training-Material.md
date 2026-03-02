@@ -27,6 +27,8 @@ Write your content here
 ## Training events
  
 Write your content here
+
+[Link]
  
 **[Go To Top](#top)**
 
