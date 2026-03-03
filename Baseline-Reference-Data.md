@@ -57,7 +57,8 @@ Typical contents include:
 
 These sources are particularly valuable because they provide structured, standardized descriptors that are widely used in policy and professional practice. At the same time, they are not measurements of real operation; therefore they are often evaluated and complemented using dynamic data (e.g., metered time series) in dedicated workflows.
 
-Note: Access and licensing conditions for national registries and EPC datasets can differ substantially. ReLIFE documents dataset-specific terms in the metadata.
+> [!NOTE]
+> Access and licensing conditions for national registries and EPC datasets can differ substantially. ReLIFE documents dataset-specific terms in the metadata.
 
 **[Go To Top](#top)**
  
