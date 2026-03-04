@@ -12,32 +12,21 @@ Baseline Reference Data consists of pre-compiled, infrequently updated datasets 
 
 The building stock dataset provides a harmonized description of buildings across all 27 EU Member States. Buildings are structured by sector and type, using a typology that supports consistent cross-country comparisons and downstream modelling.
 
-| Sector | Categories (used in ReLIFE) |
+| Sector | Categories used in ReLIFE|
 |---|---|
 | **Residential buildings** | Single-family and terraced houses<br>Multifamily houses<br>Apartment blocks |
 | **Service buildings** | Offices<br>Trade<br>Education<br>Health<br>Hotels and restaurants<br>Other non-residential buildings |
 
-* Residential buildings are represented as:
-  * single-family and terraced houses,
-  * multifamily houses,
-  * apartment blocks.
-
-* Service buildings are represented as:
-  * offices,
-  * trade,
-  * education,
-  * health,
-  * hotels and restaurants,
-  * other non-residential buildings.
-
 To capture the effect of construction standards and renovation history, each building type is further differentiated by construction vintage classes:
-* before 1945,
-* 1945 – 1969,
-* 1970 – 1979,
-* 1980 – 1989,
-* 1990 – 1999,
-* 2000 – 2010,
-* 2011 – 2023.
+| Vintage class | Years |
+|---|---|
+| 1 | before 1945 |
+| 2 | 1945–1969 |
+| 3 | 1970–1979 |
+| 4 | 1980–1989 |
+| 5 | 1990–1999 |
+| 6 | 2000–2010 |
+| 7 | 2011–2023 |
 
 Each resulting building set (e.g., “Austrian multifamily houses, 1970–1979”) is characterized by a comprehensive parameter vector (currently ~65 parameters). These parameters cover, among others, geometry and size, construction and materials, thermal properties, energy demand for space heating, cooling, and domestic hot water, and selected occupancy/ownership descriptors. The intent is not to describe individual buildings, but to provide a representative baseline for statistical groups.
 
