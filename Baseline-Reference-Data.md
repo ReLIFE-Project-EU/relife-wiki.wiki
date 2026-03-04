@@ -62,7 +62,7 @@ When using Baseline Reference Data, please cite (i) the ReLIFE dataset entry (na
 
 A recommended citation format is:
 
-ReLIFE Baseline Reference Data (Dataset Name), Version X.Y, accessed YYYY-MM-DD.
+* ReLIFE Baseline Reference Data (Dataset Name), Version X.Y, accessed YYYY-MM-DD.
 
 If a specific subsection is used (e.g., CAPEX assumptions or the building stock archetype table), cite that subsection explicitly in your text and include the dataset version in the reference list.
 
