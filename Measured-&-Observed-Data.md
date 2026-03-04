@@ -26,6 +26,9 @@ Please cite (i) the ReLIFE dataset entry (dataset name + version), and (ii) the 
 Recommended citation format:
 
 * ReLIFE Measured & Observed Data (Dataset Name), Version X.Y, accessed YYYY-MM-DD.
+
+> [!NOTE]
+> This section needs to be reviewed and is only a preliminary version!
  
 **[Go To Top](#top)**
  
@@ -38,7 +41,10 @@ This page and the associated datasets are maintained within the ReLIFE consortiu
 | Estonia EPC assessment | EURAC | EURAC | 2026-03-04 |
 | Estonia PV detection | EURAC | EURAC | 2026-03-04 |
 | Ferrara thermal analysis | EURAC | EURAC | — |
- 
+
+> [!NOTE]
+> This section needs to be reviewed and is only a preliminary version!
+
 **[Go To Top](#top)**
  
 ## License
@@ -52,6 +58,9 @@ Licensing and access conditions depend on the underlying sources (e.g., imagery 
 * licensing terms,
 
 * and any restrictions on use.
+
+> [!NOTE]
+> This section needs to be reviewed and is only a preliminary version!
  
 **[Go To Top](#top)**
  
@@ -61,4 +70,7 @@ This work is carried out within the ReLIFE project and is co-funded by the Europ
 
 Co-funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or CINEA. Neither the European Union nor CINEA can be held responsible for them.
  
+> [!NOTE]
+> This section needs to be reviewed and is only a preliminary version!
+
 **[Go To Top](#top)**
