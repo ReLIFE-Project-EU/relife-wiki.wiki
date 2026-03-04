@@ -66,7 +66,7 @@ This subsection summarizes measured energy consumption and load datasets used to
 | **AEMO NEM aggregated price and demand** | *Dataset contains aggregated regional electricity demand and reference price data from the Australian Energy Market Operator (AEMO) National Electricity Market (NEM).* | Aggregated price & demand time series. |
 | **Belgium electricity smart meter sample** | *Dataset containing 15-minute electricity consumption and injection data from anonymized residential smart meters in Flanders, including timestamps and indicators for household equipment (e.g. PV, heat pump, EV) and contract category.* | Electricity smart meter sample (time series). |
 | **Belgium gas meter sample** | *Dataset containing hourly gas consumption data from anonymized residential smart meters in Flanders, including timestamps, meter type, and contract category information.* | Gas meter sample (time series). |
-| **Lower Saxony residential electric load** (Table 16) | *Excel dataset listing building renovation components and energy systems together with technical characteristics and cost information (e.g. thermal properties, capacities, efficiencies, and unit prices).* | Excel table with technical and cost data |
+| **Lower Saxony residential electric load** | *Excel dataset listing building renovation components and energy systems together with technical characteristics and cost information (e.g. thermal properties, capacities, efficiencies, and unit prices).* | Excel table with technical and cost data |
 
 
 > [!NOTE]
