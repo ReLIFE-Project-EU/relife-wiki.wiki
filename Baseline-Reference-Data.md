@@ -39,10 +39,10 @@ CAPEX data provides harmonized investment costs for common renovation measures a
 ### Technology operating costs - Operating Expenditure (OPEX)  
 To be added.
 
-### Climate indicators
-To be added.
+<!-- ### Climate indicators -->
+<!-- To be added. -->
 
-### Energy Performance Certificates & building registry baseline
+### Energy Performance Certificates baseline
 In addition to EU-wide archetype baselines, ReLIFE analyses also rely on administrative building datasets where available (e.g., national Energy Performance Certificates (EPCs) and building registries). In the context of ReLIFE research workflows (including analyses related to EPC validity as a proxy for operational performance), these datasets act as a baseline description at the building record level.
 
 Typical contents include:
@@ -58,24 +58,59 @@ These sources are particularly valuable because they provide structured, standar
  
 ## How To Cite
  
-Write your content here
- 
+When using Baseline Reference Data, please cite (i) the ReLIFE dataset entry (name + version), and (ii) the original upstream sources where applicable.
+
+A recommended citation format is:
+
+ReLIFE Baseline Reference Data (Dataset Name), Version X.Y, accessed YYYY-MM-DD.
+
+If a specific subsection is used (e.g., CAPEX assumptions or the building stock archetype table), cite that subsection explicitly in your text and include the dataset version in the reference list.
+
+> [!NOTE]
+> This section needs to be reviewed and is only a preliminary version!
+
 **[Go To Top](#top)**
  
 ## Authors And Reviewers
  
-Write your content here
+| Dataset | Maintainer | Reviewer | Last review |
+|---|---|---|---|
+| Building stock | EURAC | TUW | 2026-03-04 |
+| CAPEX | EURAC | TUW | 2026-03-4 |
+| OPEX | EURAC | TUW | — |
+| EPC | TUW | EURAC | — |
+
+> [!NOTE]
+> This section needs to be reviewed and is only a preliminary version!
  
 **[Go To Top](#top)**
  
 ## License
  
-Write your content here
- 
+Licensing depends on the underlying source. Wherever redistribution is permitted, ReLIFE publishes harmonized outputs with clear metadata describing:
+
+* source and provenance,
+
+* permitted use,
+
+* access conditions,
+
+* and any restrictions.
+
+If a dataset is released openly through the platform, its license is stated explicitly on the dataset page (e.g., ODbL v1.0 for open releases). For restricted inputs (e.g., certain administrative registries), ReLIFE provides derived indicators and documentation in compliance with the applicable terms.
+
+> [!NOTE]
+> This section needs to be reviewed and is only a preliminary version!
+
 **[Go To Top](#top)**
  
 ## Acknowledgement
  
-Write your content here
+This work is carried out within the ReLIFE project and is co-funded by the European Union (CINEA) under Grant Agreement No. **101167067**.
+
+Co-funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or CINEA. Neither the European Union nor CINEA can be held responsible for them.
+
+> [!NOTE]
+> This section needs to be reviewed and is only a preliminary version!
  
 **[Go To Top](#top)**
