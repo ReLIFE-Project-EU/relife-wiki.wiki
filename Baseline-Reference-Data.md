@@ -72,7 +72,9 @@ If a specific subsection is used (e.g., CAPEX assumptions or the building stock 
 **[Go To Top](#top)**
  
 ## Authors And Reviewers
- 
+
+This page and the associated datasets are maintained within the ReLIFE consortium. Dataset-specific ownership, reviewers, and contacts are listed in the metadata of each dataset entry.
+
 | Dataset | Maintainer | Reviewer | Last review |
 |---|---|---|---|
 | Building stock | EURAC | TUW | 2026-03-04 |
