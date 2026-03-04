@@ -99,6 +99,7 @@ This page and the associated datasets are maintained within the ReLIFE consortiu
 | CAPEX | EURAC | TUW | 2026-03-04 |
 | OPEX | EURAC | TUW | — |
 | EPC | TUW | EURAC | — |
+| Energy consumption datasets | TUW | TUW | 2026-03-04 |
 
 > [!NOTE]
 > This section needs to be reviewed and is only a preliminary version!
