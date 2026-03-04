@@ -2,7 +2,7 @@
 
 ## Introduction
  
-Baseline Reference Data consists of pre-compiled, infrequently updated datasets that describe the European building stock and its context. In ReLIFE, these datasets serve as the starting point for analyses and services: they provide harmonized assumptions for building archetypes, technology costs, climate indicators, and typical end-use energy needs. The baseline is designed to be consistent across EU-27, transparent in scope, and suitable for comparisons with evidence-based (“dynamic”) enhancements.
+Baseline Reference Data consists of pre-compiled, infrequently updated datasets that describe the European building stock and its context. In ReLIFE, these datasets serve as the starting point for analyses and services: they provide harmonized assumptions for building archetypes, technology costs, <!-- climate indicators, --> and typical end-use energy needs. The baseline is designed to be consistent across EU-27, transparent in scope, and suitable for comparisons with evidence-based (“dynamic”) enhancements.
  
 **[Go To Top](#top)**
  
