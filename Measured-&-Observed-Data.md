@@ -33,7 +33,11 @@ Recommended citation format:
  
 This page and the associated datasets are maintained within the ReLIFE consortium. Dataset-specific ownership, reviewers, and contacts are listed in the metadata of each dataset entry.
 
-
+| Dataset | Maintainer | Reviewer | Last review |
+|---|---|---|---|
+| Estonia EPC assessment | EURAC | EURAC | 2026-03-04 |
+| Estonia PV detection | EURAC | EURAC | 2026-03-04 |
+| Ferrara thermal analysis | EURAC | EURAC | — |
  
 **[Go To Top](#top)**
  
