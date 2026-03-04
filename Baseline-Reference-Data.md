@@ -51,6 +51,24 @@ Typical contents include:
 
 These sources are particularly valuable because they provide structured, standardized descriptors that are widely used in policy and professional practice. At the same time, they are not measurements of real operation; therefore they are often evaluated and complemented using dynamic data (e.g., metered time series) in dedicated workflows.
 
+### Energy consumption datasets
+
+This subsection summarizes measured energy consumption and load datasets used to characterize real-world energy use and support benchmarking across contexts.
+
+| Dataset | Description and purpose | Data type / notes |
+|---|---|---|
+| **Croatian public buildings** | *Building-level dataset containing reported monthly energy consumption and water use data for public buildings, together with basic building characteristics.* | Energy consumption time series (building level). |
+| **SmartMeter Energy Consumption Data in London Households** | *Dataset containing half-hourly electricity consumption measurements from anonymized residential smart meters in London households, including timestamps and tariff group information.* | Smart meter consumption time series (household level). |
+| **OpenMeter Dataplatform** | *Web-based platform providing smart meter data with filtering, preprocessing (e.g. resampling and conversion), visualization, download functionality, and REST API access.* | Metering/monitoring platform dataset. |
+| **Forefront Dataset** | * Dataset contains smart meter data and EPC status information for residential buildings in Aalborg (2018–2022) and is used to analyse energy consumption patterns in relation to building energy labels.* | Observational / monitoring dataset. |
+| **Wind-Solar-Heat Pump District (WPuQ)** | *Dataset contains multi-year electric load measurements from 38 residential households in Lower Saxony, Germany, provided at multiple temporal resolutions and including spatial aggregations and weather data.* | District/system dataset; multi-vector context. |
+| **Danish residential buildings smart meter** | *Dataset contains cleaned and anonymized hourly smart heat meter data from Danish residential buildings, including building characteristics and energy label information where available* | Smart meter time series (residential buildings). |
+| **AEMO NEM aggregated price and demand** | *Dataset contains aggregated regional electricity demand and reference price data from the Australian Energy Market Operator (AEMO) National Electricity Market (NEM).* | Aggregated price & demand time series. |
+| **Belgium electricity smart meter sample** | *Dataset containing 15-minute electricity consumption and injection data from anonymized residential smart meters in Flanders, including timestamps and indicators for household equipment (e.g. PV, heat pump, EV) and contract category.* | Electricity smart meter sample (time series). |
+| **Belgium gas meter sample** | *Dataset containing hourly gas consumption data from anonymized residential smart meters in Flanders, including timestamps, meter type, and contract category information.* | Gas meter sample (time series). |
+| **Lower Saxony residential electric load** (Table 16) | *Excel dataset listing building renovation components and energy systems together with technical characteristics and cost information (e.g. thermal properties, capacities, efficiencies, and unit prices).* | Excel table with technical and cost data |
+
+
 > [!NOTE]
 > Access and licensing conditions for national registries and EPC datasets can differ substantially. ReLIFE documents dataset-specific terms in the metadata.
 
