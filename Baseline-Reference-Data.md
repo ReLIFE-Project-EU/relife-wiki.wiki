@@ -76,7 +76,7 @@ If a specific subsection is used (e.g., CAPEX assumptions or the building stock 
 | Dataset | Maintainer | Reviewer | Last review |
 |---|---|---|---|
 | Building stock | EURAC | TUW | 2026-03-04 |
-| CAPEX | EURAC | TUW | 2026-03-4 |
+| CAPEX | EURAC | TUW | 2026-03-04 |
 | OPEX | EURAC | TUW | — |
 | EPC | TUW | EURAC | — |
 
