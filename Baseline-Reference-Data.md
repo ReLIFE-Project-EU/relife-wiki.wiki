@@ -12,15 +12,10 @@ Baseline Reference Data consists of pre-compiled, infrequently updated datasets 
 
 The building stock dataset provides a harmonized description of buildings across all 27 EU Member States. Buildings are structured by sector and type, using a typology that supports consistent cross-country comparisons and downstream modelling.
 
-<details>
-  <summary><b>Building categories</b></summary>
-
-| Sector | Categories |
+| Sector | Categories (used in ReLIFE) |
 |---|---|
-| **Residential** | Single-family and terraced houses<br>Multifamily houses<br>Apartment blocks |
-| **Service** | Offices<br>Trade<br>Education<br>Health<br>Hotels and restaurants<br>Other non-residential buildings |
-
-</details>
+| **Residential buildings** | Single-family and terraced houses<br>Multifamily houses<br>Apartment blocks |
+| **Service buildings** | Offices<br>Trade<br>Education<br>Health<br>Hotels and restaurants<br>Other non-residential buildings |
 
 * Residential buildings are represented as:
   * single-family and terraced houses,
