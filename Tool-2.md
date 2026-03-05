@@ -117,3 +117,23 @@ The PRA currently provides portfolio analysis outputs based on the active Foreca
 ## Planned Enhancements
 
 The PRA target design includes fuller Technical-service integration (including MCDA-oriented outputs) and expanded financing modes. These remain planned and are subject to change during development.
+
+## How To Cite
+
+Please refer to the [How To Cite](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Welcome-Page#how-to-cite) section on the Welcome Page.
+
+## Authors And Reviewers
+
+- [Andrés García Mangas](https://github.com/agmangas) (CTIC)
+
+For further information, please check the [revisions page](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Tool-2/_history) of this page.
+
+## License
+
+The ReLIFE open source projects are licensed under the [EUPL-1.2](https://eupl.eu/) license. Please check each repository for project-specific details.
+
+## Acknowledgement
+
+This work is carried out within the ReLIFE project and is co-funded by the European Union (CINEA) under Grant Agreement No. **101167067**.
+
+Co-funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or CINEA. Neither the European Union nor CINEA can be held responsible for them.

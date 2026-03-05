@@ -82,3 +82,23 @@ The `relife-web-ui` repository contains a `docker-compose.yml` that pulls pre-bu
 | **Containerisation**          | Docker, Docker Compose |
 | **Python package management** | uv                     |
 | **Task automation**           | Taskfile               |
+
+## How To Cite
+
+Please refer to the [How To Cite](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Welcome-Page#how-to-cite) section on the Welcome Page.
+
+## Authors And Reviewers
+
+- [Andrés García Mangas](https://github.com/agmangas) (CTIC)
+
+For further information, please check the [revisions page](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Developers-Section/_history) of this page.
+
+## License
+
+The ReLIFE open source projects are licensed under the [EUPL-1.2](https://eupl.eu/) license. Please check each repository for project-specific details.
+
+## Acknowledgement
+
+This work is carried out within the ReLIFE project and is co-funded by the European Union (CINEA) under Grant Agreement No. **101167067**.
+
+Co-funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or CINEA. Neither the European Union nor CINEA can be held responsible for them.
