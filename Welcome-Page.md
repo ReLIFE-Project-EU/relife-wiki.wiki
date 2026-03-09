@@ -33,7 +33,7 @@ The wiki is structured in the following sections — click any item to jump to t
   - [[Welcome Page]]
   - [[Baseline Reference Data]]
   - [[Measured & Observed Data]] 
-- **General Functionalities
+- **General Functionalities**
   - [[The ReLIFE Platform]]  
   - [[Access the Tools]]  
   - [[User Account functionalities]]  
