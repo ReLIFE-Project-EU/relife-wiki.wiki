@@ -23,8 +23,43 @@ These core services are combined to create the three user-facing tools:
 The platform is open-source, modular and designed for interoperability. It supports role-based access, versioned outputs and clear exportable reports so results can be shared, audited and reproduced.
  
 ## ReLIFE Wiki
- 
-Write your content here
+
+This Wiki is the living documentation for the ReLIFE platform: it explains the project goals, the platform architecture, the three services and tools, the datasets, methodological notes, user guides, developer documentation and training materials. It is written for both end-users (homeowners, advisors, policy staff) and implementers (developers, data stewards, reviewers).
+
+The wiki is structured in the following sections — click any item to jump to that page:
+
+- [[Homepage]] — Wiki introduction and navigational hub.  
+- [[Welcome Page (Introduction to the ReLIFE Project, Platform and this Wiki)]]  
+- **Data**  
+  - [[Baseline Reference Data]]  
+  - [[Measured & Observed Data]]  
+  - [[Open data repository]]  
+- **General Functionalities**  
+  - [[The ReLIFE Platform]]  
+  - [[Access the Tools]]  
+  - [[User Account functionalities]]  
+- **ReLIFE Tools**  
+  - [[Home Renovation Assistant (HRA)]]  
+  - [[Portfolio Renovation Advisor (PRA)]]  
+  - [[Renovation Strategy Explorer (RSE)]]  
+- [[Additional Resources]] — guides to financial instruments, market studies, mapping & how to update resources.  
+- **ReLIFE Services**  
+  - [[Technical Service]]  
+  - [[Forecasting Service]]  
+  - [[Financial Service]]  
+- [[How to use the ReLIFE Tool (Guidelines)]] — use cases and step-by-step walkthroughs.  
+- [[Learning Center]] — training materials, tutorials and recordings.  
+- [[Developers Section]] — APIs, data schemas, deployment and contribution notes.
+
+---
+
+### How to link pages in this GitHub Wiki
+
+Use one of these simple approaches:
+
+1. **Wikilink (recommended)**  
+   ```markdown
+   [[Page Title]]
  
 ## How To Cite
 
