@@ -39,8 +39,8 @@ The wiki is structured in the following sections — click any item to jump to t
   - [[User Account functionalities]]  
 - **ReLIFE Tools**  
   - [Home Renovation Assistant (HRA)](./Tool-1)
-  - [Portfolio Renovation Advisor (PRA)](Portfolio-Renovation-Advisor-(PRA))
-  - [Renovation Strategy Explorer (RSE)](Renovation-Strategy-Explorer-(RSE)) 
+  - [Portfolio Renovation Advisor (PRA)](./Tool-2)
+  - [Renovation Strategy Explorer (RSE)](./Tool-3)
 - [[Additional Resources]] — guides to financial instruments, market studies, mapping & how to update resources.  
 - **ReLIFE Services**  
   - [[Technical Service]]  
