@@ -29,11 +29,11 @@ This Wiki is the living documentation for the ReLIFE platform: it explains the p
 The wiki is structured in the following sections — click any item to jump to that page:
 
 - [[Homepage]] — Wiki introduction and navigational hub.  
-- [[Welcome Page (Introduction to the ReLIFE Project, Platform and this Wiki)]]  
-- **Data**  
-  - [[Baseline Reference Data]]  
-  - [[Measured & Observed Data]]  
-- **General Functionalities**  
+- **Wiki Introduction**
+  - [[Welcome Page]]
+  - [[Baseline Reference Data]]
+  - [[Measured & Observed Data]] 
+- **General Functionalities
   - [[The ReLIFE Platform]]  
   - [[Access the Tools]]  
   - [[User Account functionalities]]  
@@ -41,12 +41,14 @@ The wiki is structured in the following sections — click any item to jump to t
   - [Home Renovation Assistant (HRA)](./Tool-1)
   - [Portfolio Renovation Advisor (PRA)](./Tool-2)
   - [Renovation Strategy Explorer (RSE)](./Tool-3)
-- [[Additional Resources]] — guides to financial instruments, market studies, mapping & how to update resources.  
+  - [[Additional Resources]] 
 - **ReLIFE Services**  
   - [[Technical Service]]  
   - [[Forecasting Service]]  
   - [[Financial Service]]  
-- [[How to use the ReLIFE Tool (Guidelines)]] — use cases and step-by-step walkthroughs.  
+- **How to use the ReLIFE Tool 
+  - [[Use Cases]]
+  - [[Guidelines]]
 - [[Learning Center]] — training materials, tutorials and recordings.  
 - [[Developers Section]] — APIs, data schemas, deployment and contribution notes.
 
