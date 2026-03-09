@@ -46,7 +46,7 @@ The wiki is structured in the following sections — click any item to jump to t
   - [[Technical Service]]  
   - [[Forecasting Service]]  
   - [[Financial Service]]  
-- **How to use the ReLIFE Tool 
+- **How to use the ReLIFE Tool** 
   - [[Use Cases]]
   - [[Guidelines]]
 - [[Learning Center]] — training materials, tutorials and recordings.  
