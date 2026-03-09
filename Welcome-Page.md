@@ -28,7 +28,7 @@ This Wiki is the living documentation for the ReLIFE platform: it explains the p
 
 The wiki is structured in the following sections — click any item to jump to that page:
 
-- [[Homepage]] — Wiki introduction and navigational hub.  
+- [Home](wiki) — Wiki introduction and navigational hub.  
 - **Wiki Introduction**
   - [[Welcome Page]]
   - [[Baseline Reference Data]]
