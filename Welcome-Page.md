@@ -4,11 +4,23 @@ ReLIFE is an EU-funded initiative that aims to accelerate deep energy renovation
 
 This is particularly important because the European building stock accounts for a large share of energy consumption and greenhouse gas emissions, yet renovation decisions remain complex and fragmented. By making reliable data and transparent analytical tools accessible to different stakeholders, ReLIFE aims to reduce uncertainty, support better investment decisions, and ultimately accelerate the uptake of deep energy renovations across Europe.
  
-Write your content here
-  
-## ReLIFE Tool
- 
-Write your content here
+## The ReLIFE platform
+
+The ReLIFE platform is the project’s main output and the primary way the project delivers on its goal: to make deep renovation decisions easier, less risky and more accessible. It bundles the project’s analytical capabilities into a single, user-friendly web environment.
+
+The platform backend is powered by three core services that do the heavy lifting and turn inputs into actionable outputs:
+
+- **Financial service** — translates renovation options into clear economic indicators and funding-aware recommendations (costs, payback intuition, and financing options explained simply).  
+- **Forecasting service** — produces straightforward, scenario-based projections of energy use, comfort and long-term outcomes so users can compare “what if” renovation paths.  
+- **Technical service** — generates practical technical advice and multi-criteria rankings of measures to help prioritise interventions.
+
+These core services are combined to create the three user-facing tools:
+
+- **Home Renovation Assistant (HRA)** — a guided, easy-entry tool for individual homeowners and building occupants to get quick, practical renovation recommendations.  
+- **Portfolio Renovation Advisor (PRA)** — a tool for owners or managers of multiple buildings to compare, prioritise and bundle interventions across a portfolio.  
+- **Renovation Strategy Explorer (RSE)** — a tool for planners, policy-makers and analysts to explore stock-level strategies and long-term renovation pathways.
+
+The platform is open-source, modular and designed for interoperability. It supports role-based access, versioned outputs and clear exportable reports so results can be shared, audited and reproduced.
  
 ## ReLIFE Wiki
  
