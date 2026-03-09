@@ -49,7 +49,7 @@ The wiki is structured in the following sections — click any item to jump to t
 - **How to use the ReLIFE Tool** 
   - [[Use Cases]]
   - [[Guidelines]]
-- [[Learning Center]] — training materials, tutorials and recordings.  
+- [[Training-Material]] — training materials, tutorials and recordings.  
 - [[Developers Section]] — APIs, data schemas, deployment and contribution notes.
 
 ---
