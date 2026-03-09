@@ -1,6 +1,8 @@
-# Welcome Page
+## Welcome to ReLIFE
 
-## ReLIFE Project
+ReLIFE is an EU-funded initiative that aims to accelerate deep energy renovation of the European building stock by making high-quality data, analysis, and decision-support services openly available. The project develops an open-source platform and three user-facing tools that combine building technical data, financial analysis, and forecasting to help homeowners, portfolio owners, financial actors, policy-makers, and practitioners take informed decisions about deep renovation.
+
+This is particularly important because the European building stock accounts for a large share of energy consumption and greenhouse gas emissions, yet renovation decisions remain complex and fragmented. By making reliable data and transparent analytical tools accessible to different stakeholders, ReLIFE aims to reduce uncertainty, support better investment decisions, and ultimately accelerate the uptake of deep energy renovations across Europe.
  
 Write your content here
   
