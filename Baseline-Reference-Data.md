@@ -37,7 +37,7 @@ CAPEX data provides harmonized investment costs for common renovation measures a
 * onsite generation and solar heat (PV systems, solar thermal panels).
 
 ### Technology operating costs - Operating Expenditure (OPEX)  
-To be added.
+OPEX data covers heating systems and PV panels and is split into fixed operation and maintenance (O&M) costs and energy costs. Fixed O&M costs include maintenance and insurance and are derived from scientific literature. Energy costs apply to heating systems only and are based on Eurostat data.
 
 <!-- ### Climate indicators -->
 <!-- To be added. -->
