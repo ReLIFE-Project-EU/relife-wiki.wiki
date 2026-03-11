@@ -1,7 +1,5 @@
----
-title: "{Use Cases}"
----
- 
+# Use Cases
+
 ## Introduction
  
 Write your content here

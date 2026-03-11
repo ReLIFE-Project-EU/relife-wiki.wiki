@@ -1,63 +1,65 @@
----
-title: "{The ReLIFE Platform}"
----
- 
+# The ReLIFE Platform
+
 ## Introduction
- 
-Write your content here
- 
-**[Go To Top](#top)**
- 
-## Sections
- 
-Write your content here
- 
-**[Go To Top](#top)**
 
-## User Interface
- 
-Write your content here
- 
-**[Go To Top](#top)**
- 
-## Workflow
- 
-Write your content here
- 
-**[Go To Top](#top)**
+ReLIFE is an EU LIFE programme project developed to accelerate building energy renovation across Europe. The Platform is the web-based user interface that ties everything together: it delivers the ReLIFE Tools to users through a single, unified application and coordinates the underlying Services that power them.
 
-## User Account
- 
-Write your content here
- 
-**[Go To Top](#top)**
+The architecture follows a layered model:
 
-## Data Upload/Export
- 
-Write your content here
- 
-**[Go To Top](#top)**
+- **Services** are the foundational building blocks. They handle the heavy computation: energy simulation, financial modelling, and multi-criteria decision analysis.
+- **Tools** are the user-facing features built by composing those Services. Each Tool targets a specific audience and combines the Services in a way that fits that audience's needs.
+- **Platform** is the web-based UI layer that hosts the Tools and gives users a coherent, integrated experience.
+
+> [!NOTE]
+> The platform is currently in active development. Core functionality is operational, while some features continue to evolve.
+
+## Tools Overview
+
+The Platform implements three Tools, each addressing a distinct user group:
+
+| Tool                                             | Audience                                          | Focus                                                              |
+| ------------------------------------------------ | ------------------------------------------------- | ------------------------------------------------------------------ |
+| **[Home Renovation Assistant (HRA)](Tool-1)**    | Homeowners, tenants, small building owners        | Single-building renovation with simplified guidance                |
+| **[Portfolio Renovation Advisor (PRA)](Tool-2)** | Financial institutions, ESCOs, large-scale owners | Portfolio-level assessment with detailed financial analysis        |
+| **[Renovation Strategy Explorer (RSE)](Tool-3)** | Policymakers, urban planners, researchers         | National/regional building stock analysis and strategy development |
+
+See the individual tool pages for detailed workflows, inputs, and outputs.
+
+## Services
+
+Three backend Services form the building blocks from which the Tools are constructed:
+
+```mermaid
+graph LR
+    A["User Input"] --> B["Forecasting Service"]
+    B --> C["Financial Service"]
+    B --> D["Technical Service"]
+    C --> E["Ranked Scenarios &<br/>Recommendations"]
+    D --> E
+```
+
+- **Forecasting Service** simulates building energy performance under present, 2030, and 2050 climate scenarios.
+- **Financial Service** evaluates renovation economics: financial indicators, funding options, and risk assessment.
+- **Technical Service** provides renovation measure specifications and ranks scenarios through Multi-Criteria Decision Analysis (MCDA).
+
+Each Tool composes these Services differently depending on the depth of analysis and the type of output its audience requires. See the individual tool pages for details on how each Service is used within each Tool.
 
 ## How To Cite
- 
-Write your content here
- 
-**[Go To Top](#top)**
+
+Please refer to the [How To Cite](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Welcome-Page#how-to-cite) section on the Welcome Page.
 
 ## Authors And Reviewers
- 
-Write your content here
- 
-**[Go To Top](#top)**
+
+- [Andrés García Mangas](https://github.com/agmangas) (CTIC)
+
+For further information, please check the [revisions page](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/The-ReLIFE-Platform/_history) of this page.
 
 ## License
- 
-Write your content here
- 
-**[Go To Top](#top)**
- 
+
+The ReLIFE open source projects are licensed under the [EUPL-1.2](https://eupl.eu/) license. Please check each repository for project-specific details.
+
 ## Acknowledgement
- 
-Write your content here
- 
-**[Go To Top](#top)**
+
+This work is carried out within the ReLIFE project and is co-funded by the European Union (CINEA) under Grant Agreement No. **101167067**.
+
+Co-funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or CINEA. Neither the European Union nor CINEA can be held responsible for them.

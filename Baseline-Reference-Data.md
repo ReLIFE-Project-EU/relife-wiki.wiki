@@ -1,78 +1,137 @@
----
-title: "{Baseline Reference Data}"
----
- 
+# Baseline Reference Data
+
 ## Introduction
  
-This section covers pre-compiled datasets on building stock, technologies, climate indicators, and typical energy use. These datasets are updated infrequently and serve as the platform's starting point.
+Baseline Reference Data consists of pre-compiled, infrequently updated datasets that describe the European building stock and its context. In ReLIFE, these datasets serve as the starting point for analyses and services: they provide harmonized assumptions for building archetypes, technology costs, <!-- climate indicators, --> and typical end-use energy needs. The baseline is designed to be consistent across EU-27, transparent in scope, and suitable for comparisons with evidence-based (“dynamic”) enhancements.
  
 **[Go To Top](#top)**
  
 ## Sections
  
-### Building stock  
-This dataset describes the building stock of the 27 EU Member States. Buildings in each Member State are categorized into the following types and subtypes:
-* Residential buildings
-  * Single-family and terraced houses
-  * Multifamily houses
-  * Apartment blocks
+### Building stock (EU-27 archetype baseline)
 
-* Service buildings
-  * Offices
-  * Trade
-  * Education
-  * Health
-  * Hotels and restaurants
-  * Other non-residential buildings
+The building stock dataset provides a harmonized description of buildings across all 27 EU Member States. Buildings are structured by sector and type, using a typology that supports consistent cross-country comparisons and downstream modelling.
 
-For all these building categories, 7 age classes are considered:
-* Before 1945
-* 1945 – 1969
-* 1970 – 1979
-* 1980 – 1989 
-* 1990 – 1999
-* 2000 – 2010 
-* 2011 – 2023
+| Sector | Categories used in ReLIFE|
+|---|---|
+| **Residential buildings** | Single-family and terraced houses<br>Multifamily houses<br>Apartment blocks |
+| **Service buildings** | Offices<br>Trade<br>Education<br>Health<br>Hotels and restaurants<br>Other non-residential buildings |
 
-Each building set (e.g., Austrian multifamily houses built between 1970 and 1979) is characterized by 65 parameters covering area and volume, building materials, thermal properties, energy demand for space heating, cooling, and domestic hot water, as well as occupation and ownership status.
+To capture the effect of construction standards and renovation history, each building type is further differentiated by construction vintage classes:
+| Vintage class | Years |
+|---|---|
+| 1 | before 1945 |
+| 2 | 1945–1969 |
+| 3 | 1970–1979 |
+| 4 | 1980–1989 |
+| 5 | 1990–1999 |
+| 6 | 2000–2010 |
+| 7 | 2011–2023 |
 
-### CAPEX  
-Investment costs for energy renovation measures across all 27 EU Member States:
-* Wall insulation
-* Roof insulation
-* Floor insulation
-* Window replacement
-* Heat pump installation
-* Condensing boiler installation
-* PV system installation
-* Solar thermal panels installation
+Each resulting building set (e.g., “Austrian multifamily houses, 1970–1979”) is characterized by a comprehensive parameter vector (currently ~65 parameters). These parameters cover, among others, geometry and size, construction and materials, thermal properties, energy demand for space heating, cooling, and domestic hot water, and selected occupancy/ownership descriptors. The intent is not to describe individual buildings, but to provide a representative baseline for statistical groups.
 
-### OPEX  
-To be added.
+### Technology investment costs - Capital Expenditure (CAPEX) 
+CAPEX data provides harmonized investment costs for common renovation measures and technologies across EU-27. These costs are used as baseline inputs for economic assessments and scenario analyses. Covered measures include (among others):
+* envelope measures (wall, roof, floor insulation; window replacement),
+* heating technologies (e.g., heat pump installation, condensing boiler installation),
+* onsite generation and solar heat (PV systems, solar thermal panels).
 
- 
+### Technology operating costs - Operating Expenditure (OPEX)  
+OPEX data covers heating systems and PV panels and is split into fixed operation and maintenance (O&M) costs and energy costs. Fixed O&M costs include maintenance and insurance and are derived from scientific literature. Energy costs apply to heating systems only and are based on Eurostat data.
+
+<!-- ### Climate indicators -->
+<!-- To be added. -->
+
+### Energy Performance Certificates baseline
+In addition to EU-wide archetype baselines, ReLIFE analyses also rely on administrative building datasets where available (e.g., national Energy Performance Certificates (EPCs) and building registries). In the context of ReLIFE research workflows (including analyses related to EPC validity as a proxy for operational performance), these datasets act as a baseline description at the building record level.
+
+Typical contents include:
+* EPC information (e.g., label/class, calculated indicators, technology descriptors where available, validity periods),
+* building registry attributes (e.g., construction year, building type, floor/heated area, number of dwellings/units, and other structural descriptors depending on the registry).
+
+These sources are particularly valuable because they provide structured, standardized descriptors that are widely used in policy and professional practice. At the same time, they are not measurements of real operation; therefore they are often evaluated and complemented using dynamic data (e.g., metered time series) in dedicated workflows.
+
+### Energy consumption datasets
+
+This subsection summarizes measured energy consumption and load datasets used to characterize real-world energy use and support benchmarking across contexts.
+
+| Dataset | Description and purpose | Data type / notes |
+|---|---|---|
+| **Croatian public buildings** | *Building-level dataset containing reported monthly energy consumption and water use data for public buildings, together with basic building characteristics.* | Energy consumption time series (building level). |
+| **SmartMeter Energy Consumption Data in London Households** | *Dataset containing half-hourly electricity consumption measurements from anonymized residential smart meters in London households, including timestamps and tariff group information.* | Smart meter consumption time series (household level). |
+| **OpenMeter Dataplatform** | *Web-based platform providing smart meter data with filtering, preprocessing (e.g. resampling and conversion), visualization, download functionality, and REST API access.* | Metering/monitoring platform dataset. |
+| **Forefront Dataset** | *Dataset contains smart meter data and EPC status information for residential buildings in Aalborg (2018–2022) and is used to analyse energy consumption patterns in relation to building energy labels.* | Observational / monitoring dataset. |
+| **Wind-Solar-Heat Pump District (WPuQ)** | *Dataset contains multi-year electric load measurements from 38 residential households in Lower Saxony, Germany, provided at multiple temporal resolutions and including spatial aggregations and weather data.* | District/system dataset; multi-vector context. |
+| **Danish residential buildings smart meter** | *Dataset contains cleaned and anonymized hourly smart heat meter data from Danish residential buildings, including building characteristics and energy label information where available* | Smart meter time series (residential buildings). |
+| **AEMO NEM aggregated price and demand** | *Dataset contains aggregated regional electricity demand and reference price data from the Australian Energy Market Operator (AEMO) National Electricity Market (NEM).* | Aggregated price & demand time series. |
+| **Belgium electricity smart meter sample** | *Dataset containing 15-minute electricity consumption and injection data from anonymized residential smart meters in Flanders, including timestamps and indicators for household equipment (e.g. PV, heat pump, EV) and contract category.* | Electricity smart meter sample (time series). |
+| **Belgium gas meter sample** | *Dataset containing hourly gas consumption data from anonymized residential smart meters in Flanders, including timestamps, meter type, and contract category information.* | Gas meter sample (time series). |
+| **Lower Saxony residential electric load** | *Excel dataset listing building renovation components and energy systems together with technical characteristics and cost information (e.g. thermal properties, capacities, efficiencies, and unit prices).* | Excel table with technical and cost data |
+
+
+> [!NOTE]
+> Access and licensing conditions for national registries and EPC datasets can differ substantially. ReLIFE documents dataset-specific terms in the metadata.
+
 **[Go To Top](#top)**
  
 ## How To Cite
  
-Write your content here
- 
+When using Baseline Reference Data, please cite (i) the ReLIFE dataset entry (name + version), and (ii) the original upstream sources where applicable.
+
+A recommended citation format is:
+
+* ReLIFE Baseline Reference Data (Dataset Name), Version X.Y, accessed YYYY-MM-DD.
+
+If a specific subsection is used (e.g., CAPEX assumptions or the building stock archetype table), cite that subsection explicitly in your text and include the dataset version in the reference list.
+
+> [!NOTE]
+> This section needs to be reviewed and is only a preliminary version!
+
 **[Go To Top](#top)**
  
 ## Authors And Reviewers
- 
-Write your content here
+
+This page and the associated datasets are maintained within the ReLIFE consortium. Dataset-specific ownership, reviewers, and contacts are listed in the metadata of each dataset entry.
+
+| Dataset | Maintainer | Reviewer | Last review |
+|---|---|---|---|
+| Building stock | EURAC | TUW | 2026-03-04 |
+| CAPEX | EURAC | TUW | 2026-03-04 |
+| OPEX | EURAC | TUW | — |
+| EPC | TUW | EURAC | — |
+| Energy consumption datasets | TUW | TUW | 2026-03-04 |
+
+> [!NOTE]
+> This section needs to be reviewed and is only a preliminary version!
  
 **[Go To Top](#top)**
  
 ## License
  
-Write your content here
- 
+Licensing depends on the underlying source. Wherever redistribution is permitted, ReLIFE publishes harmonized outputs with clear metadata describing:
+
+* source and provenance,
+
+* permitted use,
+
+* access conditions,
+
+* and any restrictions.
+
+If a dataset is released openly through the platform, its license is stated explicitly on the dataset page (e.g., ODbL v1.0 for open releases). For restricted inputs (e.g., certain administrative registries), ReLIFE provides derived indicators and documentation in compliance with the applicable terms.
+
+> [!NOTE]
+> This section needs to be reviewed and is only a preliminary version!
+
 **[Go To Top](#top)**
  
 ## Acknowledgement
  
-Write your content here
+This work is carried out within the ReLIFE project and is co-funded by the European Union (CINEA) under Grant Agreement No. **101167067**.
+
+Co-funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or CINEA. Neither the European Union nor CINEA can be held responsible for them.
+
+> [!NOTE]
+> This section needs to be reviewed and is only a preliminary version!
  
 **[Go To Top](#top)**

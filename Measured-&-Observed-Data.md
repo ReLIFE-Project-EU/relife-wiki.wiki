@@ -1,46 +1,76 @@
----
-title: "{Measured & Observed Data}"
----
- 
+# Measured & Observed Data
+
 ## Introduction
  
-This section covers time- and event-sensitive data from sensing and metering, used to validate the baseline, detect renovations, and fill gaps with empirical evidence.
+Measured & Observed Data comprises time- and event-sensitive datasets derived from remote sensing and metering/monitoring activities. In ReLIFE, these datasets serve as an empirical evidence layer: they are used to validate and enrich baseline reference data, support the detection of renovation-related elements, and fill information gaps where purely compiled datasets are insufficient. Compared to baseline datasets, measured and observed data typically offers higher spatial detail and/or temporal variability, but may be limited to specific regions, periods, or case studies.
  
 **[Go To Top](#top)**
  
 ## Sections
  
-### Estonia EPC Assessment 
-A GeoPackage linking residential building footprints with thermal statistics (winter/summer LST from Landsat 8-9 and SDGSAT) and EPC ratings (High A–D vs. Low E–H) sourced from the Estonian Building Registry (e-ehitis). It is paired with a zip archive of cropped orthophotos derived from the Estonian Land Board (Maa-amet) geoportal.
+### Estonia EPC assessment (remote sensing + registry linkage)
+This dataset links residential building footprints with thermal statistics and EPC-based performance classes. Thermal indicators are based on winter/summer land surface temperature (LST) derived from Landsat 8–9 and SDGSAT imagery. EPC ratings are sourced from the Estonian Building Registry (e-ehitis) and aggregated into two groups (High: A–D vs. Low: E–H) to support robust comparisons. The dataset is provided as a GeoPackage and is accompanied by a ZIP archive containing cropped orthophotos derived from the Estonian Land Board (Maa-amet) geoportal.
 
-### Estonia PV Detection  
-A dataset for photovoltaic detection containing 320 x 320 TIF images of residential rooftops, derived from Estonian Land Board orthophotos (Maa-amet geoportal) and accompanied by a GeoPackage with identified PV panel geometries.
+### Estonia PV detection (aerial imagery training data)
+This dataset supports photovoltaic (PV) detection on residential rooftops. It contains 320×320 GeoTIFF image tiles derived from orthophotos provided via the Estonian Land Board (Maa-amet) geoportal. The dataset is accompanied by a GeoPackage containing identified PV panel geometries, enabling spatial reference and model training/validation workflows.
 
-### Ferrara Thermal Analysis  
-A GeoPackage combining building characteristics (age, use) with features derived from high-resolution aerial thermal imagery provided by the Municipality of Ferrara (Comune di Ferrara Open Data).
+### Ferrara thermal analysis (high-resolution aerial thermal imagery)
+This dataset combines building descriptors (e.g., age and use, where available) with features derived from high-resolution aerial thermal imagery provided through the Municipality of Ferrara (Comune di Ferrara Open Data). It is provided as a GeoPackage and supports localized analyses of thermal patterns at building level.
  
 **[Go To Top](#top)**
  
 ## How To Cite
  
-Write your content here
+Please cite (i) the ReLIFE dataset entry (dataset name + version), and (ii) the original upstream sources stated in the dataset metadata (e.g., imagery providers and registries), where applicable.
+
+Recommended citation format:
+
+* ReLIFE Measured & Observed Data (Dataset Name), Version X.Y, accessed YYYY-MM-DD.
+
+> [!NOTE]
+> This section needs to be reviewed and is only a preliminary version!
  
 **[Go To Top](#top)**
  
 ## Authors And Reviewers
  
-Write your content here
- 
+This page and the associated datasets are maintained within the ReLIFE consortium. Dataset-specific ownership, reviewers, and contacts are listed in the metadata of each dataset entry.
+
+| Dataset | Maintainer | Reviewer | Last review |
+|---|---|---|---|
+| Estonia EPC assessment | EURAC | EURAC | 2026-03-04 |
+| Estonia PV detection | EURAC | EURAC | 2026-03-04 |
+| Ferrara thermal analysis | EURAC | EURAC | — |
+
+> [!NOTE]
+> This section needs to be reviewed and is only a preliminary version!
+
 **[Go To Top](#top)**
  
 ## License
  
-Write your content here
+Licensing and access conditions depend on the underlying sources (e.g., imagery providers, registries, municipal open data). Each dataset entry documents:
+
+* provenance and source attribution,
+
+* redistribution permissions,
+
+* licensing terms,
+
+* and any restrictions on use.
+
+> [!NOTE]
+> This section needs to be reviewed and is only a preliminary version!
  
 **[Go To Top](#top)**
  
 ## Acknowledgement
  
-Write your content here
+This work is carried out within the ReLIFE project and is co-funded by the European Union (CINEA) under Grant Agreement No. **101167067**.
+
+Co-funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or CINEA. Neither the European Union nor CINEA can be held responsible for them.
  
+> [!NOTE]
+> This section needs to be reviewed and is only a preliminary version!
+
 **[Go To Top](#top)**

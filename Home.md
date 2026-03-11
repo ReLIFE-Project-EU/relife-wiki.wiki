@@ -1,18 +1,11 @@
-Welcome to the ReLIFE wiki 👋
+# Welcome to the ReLIFE Wiki 👋
 
-[Read Wiki](link to welcome-page-introduction-to-the-relife-project/){ .md-button .md-button--primary } [Edit Wiki](https://github.com/ReLIFE-project/wiki/wiki){ .md-button .md-button--primary }  
-
-[Read Wiki]: (link to the welcome page)  
-[Edit Wiki]: (https://github.com/ReLIFE-Project-EU/relife-wiki/wiki)  
-
-# Table of Contents  
-
+> [!WARNING]
+> The ReLIFE platform is currently under active development. Some features may be incomplete or behave unexpectedly, and parts of this wiki may not yet reflect the latest state of the software. We apologise for any inconvenience and appreciate your patience as the project evolves.
 
 ## 📚 Wiki Introduction
 
 * [Welcome Page](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Welcome-Page)
-
-## 🏢 Dataset
 
 * [Baseline Reference Data](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Baseline-Reference-Data)
 
@@ -28,11 +21,11 @@ Welcome to the ReLIFE wiki 👋
  
 ## 🛠️ ReLIFE Tools
 
-* [Tool 1](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Tool-1)
+* [Home Renovation Assistant (HRA)](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Tool-1)
 
-* [Tool 2](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Tool-2)
+* [Portfolio Renovation Advisor (PRA)](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Tool-2)
 
-* [Tool 3](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Tool-3)
+* [Renovation Strategy Explorer (RSE)](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Tool-3)
 
 * [Additional Resources](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Additional-Resources)
  

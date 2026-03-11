@@ -1,18 +1,16 @@
 ---
 title: "{Technical Service}"
 ---
-
+ 
 ## Introduction
 
-The Technical Service is a comprehensive, data-driven toolkit designed to support the implementation of deep renovation measures in buildings. By integrating technical, financial, and market insights, it provides stakeholders with actionable information to assess the suitability, performance, and added value of renovation technologies.
+The Technical Service is a comprehensive, data-driven framework designed to support the implementation of deep renovation measures in buildings. By integrating technical, financial, and market insights, it provides stakeholders with actionable information to assess the suitability, performance, and added value of renovation strategies.
 
 The service is organised into three interconnected components:
 
 * **Technical Sheets** – A structured archive that standardises each renovation measure by capturing key performance, cost, and environmental parameters.
 * **Multi-Criteria Decision Analysis (MCDA)** – A decision-support module that scores and ranks renovation measures across five performance pillars using the TOPSIS method.
 * **Building Stock Analysis** – A large-scale analysis component that estimates the potential impact of renovation measures at regional or national levels.
-
-Depending on the end user and intended purpose, each component is aligned with different ReLIFE tools: the Building Stock Analysis is particularly relevant for the **Renovation Strategy Explorer**, while the Technical Sheets and MCDA modules serve all three ReLIFE tools due to their broader, general-purpose application.
 
 **[Go To Top](#top)**
 
