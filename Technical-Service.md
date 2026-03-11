@@ -176,6 +176,10 @@ You are free to share and adapt this material for any purpose, provided appropri
 
 ## Acknowledgement
 
-Write your content here
+This wiki page is based on the work carried out in the context of the ReLIFE project, which has received funding from the European Union's LIFE programme (LIFE-CET) under Grant Agreement No. 101167067.
+
+The content is derived from results produced by the ReLIFE Consortium, which consists of: EURAC, TUW, IEECP, ECOSERVEIS, e-think, REVOLVE, NTUA, and CTIC.
+
+Views and opinions expressed are those of the authors only and do not reflect those of the European Union or CINEA. Neither the European Union nor the granting authority can be held responsible for them.
 
 **[Go To Top](#top)**
