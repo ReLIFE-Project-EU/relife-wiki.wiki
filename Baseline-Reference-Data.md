@@ -98,9 +98,8 @@ If a specific subsection is used (e.g., CAPEX assumptions or the building stock 
 **[Go To Top](#top)**
  
 ## Authors And Reviewers
-
 This page was written by Francesca Conselvan (e-think) and Nikolaus Diez (EEG - TU Wien).
-This page was reviewed by Simon Pezzutto (EURAC) and Giovanni Libardoni (EURAC).
+This page was reviewed by Simon Pezzutto (EURAC) and Patrick Thöni (EURAC).
 
 <!-- This page and the associated datasets are maintained within the ReLIFE consortium. Dataset-specific ownership, reviewers, and contacts are listed in the metadata of each dataset entry.
 
