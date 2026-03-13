@@ -18,23 +18,30 @@ This dataset supports photovoltaic (PV) detection on residential rooftops. It co
 This dataset combines building descriptors (e.g., age and use, where available) with features derived from high-resolution aerial thermal imagery provided through the Municipality of Ferrara (Comune di Ferrara Open Data). It is provided as a GeoPackage and supports localized analyses of thermal patterns at building level.
  
 **[Go To Top](#top)**
+
+## References
+> [!NOTE]
+> Links to the respective datasets here?
  
 ## How To Cite
+
+Francesca Conselvan and Nikolaus Diez, in ReLIFE-Wiki, ReLIFE-open-data-set-data-collection (March 2026)
  
-Please cite (i) the ReLIFE dataset entry (dataset name + version), and (ii) the original upstream sources stated in the dataset metadata (e.g., imagery providers and registries), where applicable.
+<!-- Please cite (i) the ReLIFE dataset entry (dataset name + version), and (ii) the original upstream sources stated in the dataset metadata (e.g., imagery providers and registries), where applicable.
 
 Recommended citation format:
 
 * ReLIFE Measured & Observed Data (Dataset Name), Version X.Y, accessed YYYY-MM-DD.
 
 > [!NOTE]
-> This section needs to be reviewed and is only a preliminary version!
+> This section needs to be reviewed and is only a preliminary version! -->
  
 **[Go To Top](#top)**
  
 ## Authors And Reviewers
- 
-This page and the associated datasets are maintained within the ReLIFE consortium. Dataset-specific ownership, reviewers, and contacts are listed in the metadata of each dataset entry.
+This page was written by Francesca Conselvan (e-think) and Nikolaus Diez (EEG - TU Wien).
+This page was reviewed by Simon Pezzutto (EURAC) and Patrick Thöni (EURAC).
+<!-- This page and the associated datasets are maintained within the ReLIFE consortium. Dataset-specific ownership, reviewers, and contacts are listed in the metadata of each dataset entry.
 
 | Dataset | Maintainer | Reviewer | Last review |
 |---|---|---|---|
@@ -43,13 +50,22 @@ This page and the associated datasets are maintained within the ReLIFE consortiu
 | Ferrara thermal analysis | EURAC | EURAC | — |
 
 > [!NOTE]
-> This section needs to be reviewed and is only a preliminary version!
+> This section needs to be reviewed and is only a preliminary version! -->
 
 **[Go To Top](#top)**
  
 ## License
+Copyright © 2026-2029: Francesca Conselvan and Nikolaus Diez
+
+Creative Commons Attribution 4.0 International License
+
+This work is licensed under a Creative Commons CC BY 4.0 International License.
+
+SPDX-License-Identifier: CC-BY-4.0
+
+License-Text: https://spdx.org/licenses/CC-BY-4.0.html 
  
-Licensing and access conditions depend on the underlying sources (e.g., imagery providers, registries, municipal open data). Each dataset entry documents:
+<!-- Licensing and access conditions depend on the underlying sources (e.g., imagery providers, registries, municipal open data). Each dataset entry documents:
 
 * provenance and source attribution,
 
@@ -60,17 +76,18 @@ Licensing and access conditions depend on the underlying sources (e.g., imagery 
 * and any restrictions on use.
 
 > [!NOTE]
-> This section needs to be reviewed and is only a preliminary version!
+> This section needs to be reviewed and is only a preliminary version! -->
  
 **[Go To Top](#top)**
  
 ## Acknowledgement
+We would like to convey our deepest appreciation to the LIFE [ReLIFE Project](https://www.relife-project.eu/) (Grant Agreement number 101167067), which provided the funding to carry out the present investigation.
  
-This work is carried out within the ReLIFE project and is co-funded by the European Union (CINEA) under Grant Agreement No. **101167067**.
+<!--This work is carried out within the ReLIFE project and is co-funded by the European Union (CINEA) under Grant Agreement No. **101167067**.
 
 Co-funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or CINEA. Neither the European Union nor CINEA can be held responsible for them.
  
 > [!NOTE]
-> This section needs to be reviewed and is only a preliminary version!
+> This section needs to be reviewed and is only a preliminary version! -->
 
 **[Go To Top](#top)**
