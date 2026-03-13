@@ -82,7 +82,7 @@ This subsection summarizes measured energy consumption and load datasets used to
  
 ## How To Cite
 
-Nikolaus Diez, in ReLIFE-Wiki, ReLIFE-open-data-set-data-collection (March 2026)
+Francesca Conselvan and Nikolaus Diez, in ReLIFE-Wiki, ReLIFE-open-data-set-data-collection (March 2026)
 
 <!-- When using Baseline Reference Data, please cite (i) the ReLIFE dataset entry (name + version), and (ii) the original upstream sources where applicable.
 
