@@ -75,8 +75,9 @@ This subsection summarizes measured energy consumption and load datasets used to
 **[Go To Top](#top)**
  
 ## How To Cite
- 
-When using Baseline Reference Data, please cite (i) the ReLIFE dataset entry (name + version), and (ii) the original upstream sources where applicable.
+
+
+<!-- When using Baseline Reference Data, please cite (i) the ReLIFE dataset entry (name + version), and (ii) the original upstream sources where applicable.
 
 A recommended citation format is:
 
@@ -85,7 +86,7 @@ A recommended citation format is:
 If a specific subsection is used (e.g., CAPEX assumptions or the building stock archetype table), cite that subsection explicitly in your text and include the dataset version in the reference list.
 
 > [!NOTE]
-> This section needs to be reviewed and is only a preliminary version!
+> This section needs to be reviewed and is only a preliminary version!-->
 
 **[Go To Top](#top)**
  
