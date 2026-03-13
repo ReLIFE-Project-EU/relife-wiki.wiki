@@ -118,7 +118,7 @@ This page was reviewed by Simon Pezzutto (EURAC) and Giovanni Libardoni (EURAC).
 **[Go To Top](#top)**
  
 ## License
-Copyright © 2026-2029: Nikolaus Diez
+Copyright © 2026-2029: Francesca Conselvan and Nikolaus Diez
 
 Creative Commons Attribution 4.0 International License
 
