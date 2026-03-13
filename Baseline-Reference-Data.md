@@ -73,10 +73,18 @@ This subsection summarizes measured energy consumption and load datasets used to
 > Access and licensing conditions for national registries and EPC datasets can differ substantially. ReLIFE documents dataset-specific terms in the metadata.
 
 **[Go To Top](#top)**
+
+## References
+> [!NOTE]
+> Links to the respective datasets here?
+
+**[Go To Top](#top)**
  
 ## How To Cite
- 
-When using Baseline Reference Data, please cite (i) the ReLIFE dataset entry (name + version), and (ii) the original upstream sources where applicable.
+
+Francesca Conselvan and Nikolaus Diez, in ReLIFE-Wiki, ReLIFE-open-data-set-data-collection (March 2026)
+
+<!-- When using Baseline Reference Data, please cite (i) the ReLIFE dataset entry (name + version), and (ii) the original upstream sources where applicable.
 
 A recommended citation format is:
 
@@ -85,13 +93,15 @@ A recommended citation format is:
 If a specific subsection is used (e.g., CAPEX assumptions or the building stock archetype table), cite that subsection explicitly in your text and include the dataset version in the reference list.
 
 > [!NOTE]
-> This section needs to be reviewed and is only a preliminary version!
+> This section needs to be reviewed and is only a preliminary version!-->
 
 **[Go To Top](#top)**
  
 ## Authors And Reviewers
+This page was written by Francesca Conselvan (e-think) and Nikolaus Diez (EEG - TU Wien).
+This page was reviewed by Simon Pezzutto (EURAC) and Patrick Thöni (EURAC).
 
-This page and the associated datasets are maintained within the ReLIFE consortium. Dataset-specific ownership, reviewers, and contacts are listed in the metadata of each dataset entry.
+<!-- This page and the associated datasets are maintained within the ReLIFE consortium. Dataset-specific ownership, reviewers, and contacts are listed in the metadata of each dataset entry.
 
 | Dataset | Maintainer | Reviewer | Last review |
 |---|---|---|---|
@@ -102,13 +112,21 @@ This page and the associated datasets are maintained within the ReLIFE consortiu
 | Energy consumption datasets | TUW | TUW | 2026-03-04 |
 
 > [!NOTE]
-> This section needs to be reviewed and is only a preliminary version!
+> This section needs to be reviewed and is only a preliminary version! -->
  
 **[Go To Top](#top)**
  
 ## License
- 
-Licensing depends on the underlying source. Wherever redistribution is permitted, ReLIFE publishes harmonized outputs with clear metadata describing:
+Copyright © 2026-2029: Francesca Conselvan and Nikolaus Diez
+
+Creative Commons Attribution 4.0 International License
+
+This work is licensed under a Creative Commons CC BY 4.0 International License.
+
+SPDX-License-Identifier: CC-BY-4.0
+
+License-Text: https://spdx.org/licenses/CC-BY-4.0.html 
+<!-- Licensing depends on the underlying source. Wherever redistribution is permitted, ReLIFE publishes harmonized outputs with clear metadata describing:
 
 * source and provenance,
 
@@ -121,17 +139,18 @@ Licensing depends on the underlying source. Wherever redistribution is permitted
 If a dataset is released openly through the platform, its license is stated explicitly on the dataset page (e.g., ODbL v1.0 for open releases). For restricted inputs (e.g., certain administrative registries), ReLIFE provides derived indicators and documentation in compliance with the applicable terms.
 
 > [!NOTE]
-> This section needs to be reviewed and is only a preliminary version!
+> This section needs to be reviewed and is only a preliminary version!-->
 
 **[Go To Top](#top)**
  
 ## Acknowledgement
+We would like to convey our deepest appreciation to the LIFE [ReLIFE Project](https://www.relife-project.eu/) (Grant Agreement number 101167067), which provided the funding to carry out the present investigation.
  
-This work is carried out within the ReLIFE project and is co-funded by the European Union (CINEA) under Grant Agreement No. **101167067**.
+<!-- This work is carried out within the ReLIFE project and is co-funded by the European Union (CINEA) under Grant Agreement No. **101167067**.
 
 Co-funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or CINEA. Neither the European Union nor CINEA can be held responsible for them.
 
 > [!NOTE]
-> This section needs to be reviewed and is only a preliminary version!
+> This section needs to be reviewed and is only a preliminary version!-->
  
 **[Go To Top](#top)**
