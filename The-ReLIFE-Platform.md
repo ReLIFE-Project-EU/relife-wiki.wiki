@@ -13,6 +13,10 @@ The architecture follows a layered model:
 > [!NOTE]
 > The platform is currently in active development. Core functionality is operational, while some features continue to evolve.
 
+![ReLIFE Platform, Tools, and Services diagram](imgs/platform-tools-services.png)
+
+*High-level view of the ReLIFE Platform, the three user-facing Tools, and the shared Services that support them.*
+
 ## Tools Overview
 
 The Platform implements three Tools, each addressing a distinct user group:
