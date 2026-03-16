@@ -2,20 +2,20 @@
 
 ## Introduction
 
-The ReLIFE tools are designed to be accessible without an account. All core functionality is available anonymously, so you can start exploring renovation scenarios right away.
+The ReLIFE platform is designed to let users explore the currently public parts of the web UI without creating an account first.
 
-User accounts are optional and provide access to additional features such as saving your work and exporting reports.
+User accounts are optional and currently unlock portfolio management features that are not available to anonymous users.
 
 > [!NOTE]
 > During early development, account creation is invite-only and managed by the ReLIFE admin team. Self-registration will be available in a future release. If you need an account, contact the project team.
 
 ## Using the Tools Without an Account
 
-All three tools (HRA, PRA, and RSE) can be used anonymously through a web browser. No registration or installation is required. Anonymous users have access to the full analysis workflow, including building input, simulation, and results.
+The HRA and PRA can currently be accessed anonymously through a web browser. The RSE is also publicly visible, but at the moment it is a landing page rather than a live analysis workflow. No installation is required.
 
 ## Registered Accounts
 
-Registered accounts unlock additional capabilities beyond the anonymous experience. Authentication uses Single Sign-On (SSO) via Keycloak, integrated through the platform's identity layer.
+Registered accounts unlock additional capabilities beyond the anonymous experience. In the current web UI, authentication is handled through Supabase Auth, with Keycloak used as the external identity provider for the sign-in flow.
 
 ### Available Account Features
 
@@ -25,7 +25,7 @@ The following features are currently available to registered users:
 
 ### Planned Account Features
 
-The following features are planned for registered users but are not yet available:
+The following features are planned for registered users but are not yet visible in the current web UI:
 
 - **Job history**: Review past submissions and retrieve previous results.
 - **Report export**: Generate and download reports from completed analyses.
@@ -35,13 +35,7 @@ These features will be documented here as they become available.
 
 ## Privacy and Data Protection
 
-The platform follows GDPR requirements and privacy-by-design principles:
-
-- **Data minimization**: Only data necessary for the platform's services is collected.
-- **Consent management**: Your consent is required before data is used for purposes beyond core services.
-- **Anonymization**: Personal data is anonymized or pseudonymized where applicable.
-- **Data retention**: Data is kept only as long as needed. You can request deletion of your account and associated data.
-- **Transparency**: The platform documents what data is collected, how it is used, and how you can exercise your data rights.
+ReLIFE is being developed with GDPR and privacy-by-design requirements in mind. Exact data-handling workflows can still evolve during development, so deployment-specific privacy notices and terms should be treated as the authoritative source for the currently deployed platform.
 
 ## How To Cite
 

@@ -65,7 +65,7 @@ The current PRA CSV parser expects these required columns:
 | `category`          | Building category / typology |
 | `country`           | Country                      |
 | `floor_area`        | Floor area                   |
-| `construction_year` | Construction year            |
+| `construction_period` | Construction period bucket |
 | `number_of_floors`  | Number of floors             |
 | `property_type`     | Property type                |
 
@@ -75,9 +75,10 @@ Optional columns currently recognized:
 - `floor_number`
 - `capex`
 - `annual_maintenance_cost`
+- `measures`
 
 > [!NOTE]
-> CSV validation rules and supported columns may change as the PRA data model evolves.
+> The parser still accepts `construction_year` as a legacy fallback and converts it internally to the current `construction_period` schema. CSV validation rules and supported columns may change as the PRA data model evolves.
 
 ### Financing Schemes (Current UI Status)
 
