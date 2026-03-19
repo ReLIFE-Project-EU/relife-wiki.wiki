@@ -9,6 +9,10 @@ The guidelines are organized by tool, with a preliminary section to help you ide
 > [!NOTE]
 > The ReLIFE Platform is under active development. Some features described in this wiki are partially implemented or planned. Refer to the **Current Limitations** notes in each tool section before drawing conclusions from results.
 
+## The ReLIFE Platform
+
+The ReLIFE Platform is a web-based application that delivers three user-facing tools, each targeting a different audience and scale of analysis. It is powered by three backend services — the **Forecasting Service**, the **Financial Service**, and the **Technical Service** — which handle energy simulation, financial modelling, and multi-criteria decision analysis respectively. Each tool composes these services differently depending on the depth of analysis and the type of output its audience requires. For a full overview of the platform architecture, see [The ReLIFE Platform](The-ReLIFE-Platform).
+
 **[Go To Top](#top)**
 
 ## Choosing the Right Tool
