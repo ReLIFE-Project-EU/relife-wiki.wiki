@@ -88,16 +88,43 @@ The PRA is designed for financial institutions, ESCOs, and large-scale building 
 
 ## Renovation Strategy Explorer (RSE) Guidelines
 
-The RSE is intended for policymakers, urban planners, and researchers working on regional or national renovation strategy analysis.
+The RSE is intended for policymakers, urban planners, and researchers working on regional or national renovation strategy analysis. Unlike the HRA and PRA, it is designed for strategic planning at scale — helping users explore how different renovation strategies could affect energy use, investment needs, and emissions across a city, region, or country.
 
 > [!IMPORTANT]
-> The RSE is **not yet available** as an analysis workflow. The platform currently shows a "Coming Soon" landing page at `/strategy-explorer`. No analysis can be run at this time.
+> The RSE is **not yet available** as an analysis workflow. The platform currently shows a "Coming Soon" landing page at `/strategy-explorer`. No data input forms, interactive workflow, API orchestration, or results dashboards exist in the current runtime. No analysis can be run at this time.
 
-Once the RSE is released, it will support:
+### Planned Inputs (Future)
 
-- Selection of geographic scope (country or region)
-- Configuration of renovation strategy assumptions (target volume, time horizon, phasing)
-- Scenario comparison with aggregated outputs: investment requirements, energy savings, CO₂ impact, and EPC distribution trends
+Once implemented, the RSE is expected to work with building-stock level inputs rather than individual-building definitions. Planned configuration inputs include:
+
+| Planned parameter         | Description                              |
+| ------------------------- | ---------------------------------------- |
+| Country / Region          | Geographic scope of the analysis         |
+| Renovation target volume  | Share or number of buildings to renovate |
+| Time horizon              | Target horizon for the strategy          |
+| Intervention distribution | Phasing of renovation measures over time |
+
+### Planned Outputs (Future)
+
+The RSE is expected to provide aggregated, policy-oriented outputs such as:
+
+| Planned output            | Description                                        |
+| ------------------------- | -------------------------------------------------- |
+| Investment requirements   | Aggregate capital needs by strategy/scenario       |
+| Energy savings            | Energy reduction estimates at building-stock level |
+| Emissions impact          | CO₂-related projections and comparisons            |
+| EPC distribution trends   | Changes in EPC classes across the stock            |
+| Strategy comparison views | Side-by-side comparison of policy scenarios        |
+
+### Planned Workflow (Future)
+
+Once implemented, a typical RSE session is expected to include:
+
+1. Select geographic scope (country or region).
+2. Configure renovation strategy assumptions (target volume, time horizon, phasing).
+3. Review building-stock baseline analysis.
+4. Compare strategy scenarios and projected impacts.
+5. Export results for policy communication and planning.
 
 This section will be updated with full guidelines when the RSE workflow becomes available.
 
