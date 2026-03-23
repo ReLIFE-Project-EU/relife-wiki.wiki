@@ -2,7 +2,7 @@
 
 ## Introduction
 
-ReLIFE is an EU LIFE programme project developed to accelerate building energy renovation across Europe. The Platform is the web-based user interface that ties everything together: it delivers the ReLIFE Tools to users through a single, unified application and coordinates the underlying Services that power them.
+ReLIFE is an EU LIFE programme project developed to accelerate building energy renovation across Europe. The Platform is the web-based user interface that brings the ReLIFE Tools together in a single application and connects them to the underlying Services.
 
 The architecture follows a layered model:
 
@@ -19,7 +19,7 @@ The architecture follows a layered model:
 
 ## Tools Overview
 
-The Platform implements three Tools, each addressing a distinct user group:
+The platform exposes three Tools for distinct user groups:
 
 | Tool                                             | Audience                                          | Focus                                                              |
 | ------------------------------------------------ | ------------------------------------------------- | ------------------------------------------------------------------ |
@@ -27,11 +27,19 @@ The Platform implements three Tools, each addressing a distinct user group:
 | **[Portfolio Renovation Advisor (PRA)](Tool-2)** | Financial institutions, ESCOs, large-scale owners | Portfolio-level assessment with detailed financial analysis        |
 | **[Renovation Strategy Explorer (RSE)](Tool-3)** | Policymakers, urban planners, researchers         | National/regional building stock analysis and strategy development |
 
-See the individual tool pages for detailed workflows, inputs, and outputs.
+Current implementation status in the web UI:
+
+| Tool | Current availability |
+| ---- | -------------------- |
+| **HRA** | Live guided workflow |
+| **PRA** | Live guided workflow |
+| **RSE** | Landing page only, with "Coming Soon" messaging |
+
+See the individual tool pages for detailed workflows, inputs, outputs, and current limitations.
 
 ## Services
 
-Three backend Services form the building blocks from which the Tools are constructed:
+Three backend Services provide the building blocks used by the Tools:
 
 ```mermaid
 graph LR
@@ -46,7 +54,11 @@ graph LR
 - **Financial Service** evaluates renovation economics: financial indicators, funding options, and risk assessment.
 - **Technical Service** provides renovation measure specifications and ranks scenarios through Multi-Criteria Decision Analysis (MCDA).
 
-Each Tool composes these Services differently depending on the depth of analysis and the type of output its audience requires. See the individual tool pages for details on how each Service is used within each Tool.
+The current web UI does not use all three Services in the same way for every Tool:
+
+- **HRA** currently uses the Forecasting, Financial, and Technical Services in its active flow.
+- **PRA** currently uses the Forecasting and Financial Services in its active flow. Technical-service-backed ranking is planned but not active yet.
+- **RSE** does not yet run an analysis workflow in the current platform instance.
 
 ## How To Cite
 

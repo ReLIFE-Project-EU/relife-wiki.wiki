@@ -6,7 +6,7 @@ The Home Renovation Assistant (HRA) is the ReLIFE tool for homeowners, tenants, 
 
 In plain terms, this tool helps you explore renovation options for one home (or one small building) and compare the likely impact before making decisions. It is designed to answer practical questions such as: Which measures should I consider first? How much could energy performance improve? What might the financial outcome look like under different assumptions?
 
-The HRA brings together building inputs, renovation scenario evaluation, and financial results in one guided workflow. A user can use it to test supported renovation measures, compare scenarios side by side, and get decision-support ranking in a format that is easier to understand than raw technical calculations.
+The HRA brings together building inputs, renovation scenario evaluation, and financial results in one guided workflow. It lets users test supported renovation measures, compare scenarios side by side, and review decision-support ranking in a format that is easier to understand than raw technical calculations.
 
 The current web UI provides a usable HRA workflow, but some parts of the target design are still under development.
 
@@ -22,7 +22,7 @@ The current web UI provides a usable HRA workflow, but some parts of the target 
 | Financial integration                 | Implemented (including financial indicators and risk assessment calls)   |
 | Technical API integration             | Used in the decision-support ranking step                                |
 | MCDA ranking                          | Available in UI through the Technical API                                |
-| Renovation measure simulation support | Partial (currently limited to envelope measures in the active flow)      |
+| Renovation measure simulation support | Partial (envelope measures are the main supported path; some system scenarios are also analyzed) |
 
 ## Methodology (Current Runtime Workflow)
 
@@ -36,7 +36,7 @@ flowchart LR
 
 1. **Building Information**: The user enters building details and the tool matches the building to a reference archetype.
 2. **Energy & Renovation**: The tool evaluates selected renovation measures using the current Forecasting integration and runs financial calculations through the Financial service integration.
-3. **Results & Decision Support**: The user compares scenarios and runs persona-based ranking in the UI through the Technical API.
+3. **Results**: The user compares scenarios, reviews energy and financial outputs, and can run persona-based ranking for supported scenarios through the Technical API.
 
 > [!IMPORTANT]
 > The HRA ranking step is a live Technical API integration, but it still focuses on the currently evaluated envelope packages and some KPI inputs remain interim while the broader integration is being expanded.
@@ -58,6 +58,14 @@ Typical inputs in the current HRA flow include:
 - Core building characteristics derived from the matched archetype
 - Optional cost and financing inputs used for financial calculations
 
+The current financing options in the HRA are:
+
+| Option | Current status |
+| ------ | -------------- |
+| **Self-funded** | Available |
+| **Loan** | Available |
+| **Optional incentives** | Available as supplementary inputs |
+
 > [!NOTE]
 > Some cost fields may need explicit user input in the current implementation because of temporary backend/API limitations.
 
@@ -71,24 +79,33 @@ The HRA currently provides scenario comparison and decision-support outputs in t
 | EPC-related outputs / comparisons                                      | Available in the HRA results workflow               |
 | Financial indicators (for example ROI/NPV/IRR/payback-related outputs) | Available through Financial API integration         |
 | Financial risk assessment outputs                                      | Available through Financial API integration         |
-| Persona-based ranking / recommendation ordering                        | Available through the Technical API                 |
+| Persona-based ranking / recommendation ordering                        | Available through the Technical API for supported envelope scenarios |
 
 ### Personas (Current UI Ranking)
 
-The HRA includes persona-based ranking options in the decision-support step. The available personas are part of the current UI ranking workflow and may still evolve as the Technical API integration is expanded.
+The HRA currently exposes three ranking profiles in the decision-support step:
+
+| Persona | Focus |
+| ------- | ----- |
+| **Environmentally Conscious** | Sustainability and renewable-energy priorities |
+| **Comfort-Driven** | Indoor comfort and energy efficiency |
+| **Cost-Optimization Oriented** | Financial returns and cost savings |
+
+These profiles are part of the live UI, but the ranking workflow may still evolve as the Technical integration expands.
 
 ## Current Limitations (Important)
 
 - Renovation simulation support is partial in the current Forecasting integration path.
 - The current comparison and ranking workflow is centered on envelope packages.
-- Air-water heat pump, condensing boiler, PV, and solar thermal options are visible in the UI but are not yet supported in the active simulation path.
+- Condensing boiler and air-water heat pump scenarios can be analyzed, but they are excluded from the current ranking step.
+- PV and solar thermal options are visible in the UI but are still excluded from analysis.
 - Some Technical API criteria still rely on interim inputs while the broader integration is being expanded.
 
 ## Steps (How to Use the Current HRA)
 
 1. **Building Information**: Enter location and basic building characteristics to match a reference archetype.
 2. **Energy & Renovation**: Review baseline performance, select supported renovation measures, and configure financial assumptions.
-3. **Results & Decision Support**: Compare scenarios, review energy/financial outputs, and run persona-based ranking.
+3. **Results**: Compare scenarios, review energy and financial outputs, and optionally run persona-based ranking for supported envelope packages.
 
 ## Planned Enhancements
 

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The ReLIFE platform offers three web-based tools for building energy renovation assessment. Each tool targets a specific audience and presents renovation insights at the appropriate level of detail.
+The ReLIFE platform offers three web-based tools for building energy renovation assessment. Each one targets a specific audience and level of detail.
 
 ## Choosing the Right Tool
 
@@ -20,9 +20,18 @@ The current public early-development instance of the ReLIFE Web UI is available 
 
 **https://relife.test.ctic.es/**
 
-To get started, simply open the link above in your browser. No installation is required. The current public instance lets you access the HRA and PRA workflows without an account, while the RSE is currently available as a public landing page only.
+Open the link above in your browser to get started. The current public instance lets you access the HRA workflow and the PRA workflow entry point without an account, while the RSE is currently available as a public landing page only.
 
-Some features, such as portfolio data management, require authentication. Registered accounts also unlock additional capabilities as they become available. For details, see [User Account Functionalities](User-Account-Functionalities).
+Some features require authentication. In the current web UI, signing in is needed for **My Portfolios**, where users can create portfolios, upload CSV files, manage stored files, and import those saved CSVs into the PRA workflow. For details, see [User Account Functionalities](User-Account-Functionalities).
+
+## What You Can Access Today
+
+| Area | Anonymous access | Signed-in access |
+| ---- | ---------------- | ---------------- |
+| **HRA** | Full current workflow | Same workflow |
+| **PRA** | Workflow available, including manual portfolio entry | Same workflow, plus import from saved portfolio CSV files |
+| **RSE** | Public landing page only | Same current behavior |
+| **My Portfolios** | Not available | Available |
 
 > [!WARNING]
 > This is an early-development instance intended for testing and evaluation. Data, features, and availability may change without notice.

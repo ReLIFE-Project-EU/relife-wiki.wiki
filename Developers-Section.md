@@ -1,6 +1,6 @@
 # Developers Section
 
-This section is aimed at software developers who want to understand, reuse, or locally deploy the ReLIFE software building blocks. It covers the repository structure, how the components relate, the technology stack, and licensing.
+This section is aimed at software developers who want to understand, reuse, or locally deploy the ReLIFE software building blocks. It covers the repository structure, component relationships, the technology stack, and licensing.
 
 > [!NOTE]
 > The ReLIFE codebase is actively developed. Repository contents, APIs, and deployment procedures are subject to change. Check each repository's README for the most current instructions.
@@ -11,7 +11,7 @@ All ReLIFE source code is hosted in the [ReLIFE-Project-EU GitHub organisation](
 
 | Repository                                                                                    | Description                                                                                                                                                                                                                    |
 | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [relife-web-ui](https://github.com/ReLIFE-Project-EU/relife-web-ui)                           | The primary web interface. Implements the three ReLIFE Tools (HRA, PRA, RSE) and includes the Docker Compose file that wires the full application stack together.                                                              |
+| [relife-web-ui](https://github.com/ReLIFE-Project-EU/relife-web-ui)                           | The primary web interface. It currently provides live HRA and PRA workflows, an RSE landing page, and the user-facing routes that connect to the ReLIFE services and portfolio workspace.                                      |
 | [relife-financial-service](https://github.com/ReLIFE-Project-EU/relife-financial-service)     | REST API that calculates financial indicators (NPV, IRR, ROI, payback period), estimates adjusted renovation value (ARV), and performs risk assessment using machine learning models.                                          |
 | [relife-forecasting-service](https://github.com/ReLIFE-Project-EU/relife-forecasting-service) | REST API that simulates building thermal performance and generates Energy Performance Certificates (EPC) using the `pybuildingenergy` library. Supports present, 2030, and 2050 climate scenarios.                             |
 | [relife-technical-service](https://github.com/ReLIFE-Project-EU/relife-technical-service)     | REST API that applies Multi-Criteria Decision Analysis (MCDA) to rank and classify renovation technologies based on user-defined priorities and five evaluation pillars.                                                       |
@@ -22,7 +22,7 @@ All ReLIFE source code is hosted in the [ReLIFE-Project-EU GitHub organisation](
 
 ## Architecture
 
-The diagram below shows how the components relate at runtime. The three backend service APIs communicate with the shared data layer (Supabase and Keycloak). The web UI calls each service API and also interacts with Supabase for authentication.
+The diagram below shows how the components relate at runtime. The backend service APIs communicate with the shared data layer. The web UI calls the service APIs and uses Supabase Auth with Keycloak as the external identity provider.
 
 ```mermaid
 flowchart TD
@@ -61,7 +61,8 @@ flowchart TD
     TECH -.->|"Role verification"| KC
 ```
 
-The `relife-web-ui` repository contains a `docker-compose.yml` that pulls pre-built images of the three service APIs from the GitHub Container Registry (`ghcr.io/relife-project-eu/`) and runs them alongside the web UI through a Caddy reverse proxy.
+> [!NOTE]
+> In the current web UI codebase, the HRA actively uses the Forecasting, Financial, and Technical services. The PRA actively uses the Forecasting and Financial services. The RSE route is currently a landing page rather than a live analysis workflow.
 
 ## Technology Stack
 

@@ -2,12 +2,12 @@
 
 ## Introduction
 
-The ReLIFE platform is designed to let users explore the currently public parts of the web UI without creating an account first.
+The ReLIFE platform lets users explore the currently public parts of the web UI without creating an account first.
 
 User accounts are optional and currently unlock portfolio management features that are not available to anonymous users.
 
 > [!NOTE]
-> During early development, account creation is invite-only and managed by the ReLIFE admin team. Self-registration will be available in a future release. If you need an account, contact the project team.
+> The platform is still in active development. Authentication is already wired into the web UI, but the account lifecycle and available user features may change as the platform evolves.
 
 ## Using the Tools Without an Account
 
@@ -15,13 +15,19 @@ The HRA and PRA can currently be accessed anonymously through a web browser. The
 
 ## Registered Accounts
 
-Registered accounts unlock additional capabilities beyond the anonymous experience. In the current web UI, authentication is handled through Supabase Auth, with Keycloak used as the external identity provider for the sign-in flow.
+Registered accounts unlock additional capabilities beyond the anonymous experience. In the current web UI, authentication is handled through Supabase Auth, with Keycloak as the external identity provider for sign-in.
 
 ### Available Account Features
 
 The following features are currently available to registered users:
 
-- **My Portfolios**: Upload CSV files containing building data, organize them into portfolios, and use them in the Portfolio Renovation Advisor. This feature is accessible from the user menu after signing in.
+| Feature | What it lets you do today |
+| ------- | ------------------------- |
+| **My Portfolios** | Create, rename, and switch between saved portfolios |
+| **CSV upload** | Upload CSV files for later reuse in PRA |
+| **File management** | Review uploaded files and rename, move, download, or delete them |
+| **Quota tracking** | See the storage quota associated with your uploaded portfolio files |
+| **PRA CSV import from saved files** | Select a saved portfolio file and import it into the PRA workflow |
 
 ### Planned Account Features
 

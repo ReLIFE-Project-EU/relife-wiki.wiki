@@ -4,9 +4,9 @@
 
 The Portfolio Renovation Advisor (PRA) is the ReLIFE tool for financial institutions, ESCOs, and large-scale building owners who need portfolio-level renovation analysis.
 
-This tool is aimed at users who need to evaluate many buildings together, not just one property at a time. It helps you organize a building portfolio, apply renovation and financing assumptions, and compare results across buildings so you can identify where to focus investment effort first.
+This tool is aimed at users who need to evaluate many buildings together, not just one property at a time. It helps users organize a building portfolio, apply renovation and financing assumptions, and compare results across buildings to identify where to focus investment effort first.
 
-In practice, the PRA supports decisions such as: Which buildings in the portfolio should be prioritized? Which renovation options look more attractive under current assumptions? How do financing choices affect portfolio-level outcomes? It is intended to support screening and prioritization before deeper project-by-project due diligence.
+In practice, the PRA supports decisions such as: Which buildings in the portfolio should be prioritized? Which renovation options look more attractive under current assumptions? How do financing choices affect portfolio-level outcomes? It is intended to support screening and prioritization before deeper project-level due diligence.
 
 The current web UI provides a working PRA flow, but some advanced features from the target design are still in progress.
 
@@ -23,7 +23,7 @@ The current web UI provides a working PRA flow, but some advanced features from 
 | Financial integration                 | Implemented in the portfolio analysis flow     |
 | Technical API integration             | Not used in the current PRA analysis runtime   |
 | MCDA / ranking backend integration    | Not wired to Technical API in current runtime  |
-| Renovation measure simulation support | Partial (same backend limitations as HRA path) |
+| Renovation measure simulation support | Partial (envelope measures are the main supported path; some system scenarios are also analyzed) |
 
 ## Methodology (Current Runtime Workflow)
 
@@ -41,8 +41,11 @@ flowchart LR
 3. **Financing**: Select a financing scheme and configure financial parameters.
 4. **Results**: Run the portfolio analysis and review per-building and aggregated outputs.
 
+> [!NOTE]
+> Manual entry is available without signing in. Importing a CSV from saved portfolios uses the protected **My Portfolios** area and therefore requires authentication.
+
 > [!IMPORTANT]
-> The current PRA analysis path does not call the Technical API. Any ranking/decision-support behavior exposed in the UI should be treated as interim until the Technical-service integration is completed.
+> The current PRA analysis path does not call the Technical API, so Technical-service-backed ranking is not part of the current PRA runtime.
 
 ## Input
 
@@ -105,7 +108,9 @@ The PRA currently provides portfolio analysis outputs based on the active Foreca
 ## Current Limitations (Important)
 
 - The Technical API is not currently called by the PRA portfolio analysis runtime.
-- Renovation simulation support is partial in the current Forecasting API path (the UI includes warnings about limited measure support).
+- Renovation simulation support is partial in the current Forecasting API path.
+- Envelope measures are the main supported path for portfolio analysis.
+- Condensing boiler and air-water heat pump scenarios can be analyzed, but they do not feed a Technical-service ranking workflow because that ranking path is not active in PRA yet.
 - Some financing schemes are visible but marked as "Coming Soon" and are not yet supported.
 
 ## Steps (How to Use the Current PRA)
@@ -113,7 +118,7 @@ The PRA currently provides portfolio analysis outputs based on the active Foreca
 1. **Building Portfolio**: Import a CSV or add buildings manually.
 2. **Energy & Renovation**: Select the currently supported renovation measures to analyze.
 3. **Financing**: Choose an available financing scheme (currently Equity or Debt) and configure the required parameters.
-4. **Results**: Run the analysis and review per-building and portfolio-level outputs.
+4. **Results**: Run the analysis and review per-building and portfolio-level outputs, including portfolio summary metrics and EPC-related comparisons where available.
 
 ## Planned Enhancements
 

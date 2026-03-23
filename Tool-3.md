@@ -4,9 +4,9 @@
 
 The Renovation Strategy Explorer (RSE) is the ReLIFE tool intended for policymakers, urban planners, researchers, and public authorities working on regional or national renovation strategy analysis.
 
-Unlike the HRA and PRA, which focus on individual buildings or portfolios, the RSE is intended for strategic planning at a larger scale. Its goal is to help users explore questions such as how different renovation strategies could affect energy use, investment needs, and emissions across a city, region, or country.
+Unlike the HRA and PRA, which focus on individual buildings or portfolios, the RSE is intended for strategic planning at a larger scale. Its goal is to help users explore how different renovation strategies could affect energy use, investment needs, and emissions across a city, region, or country.
 
-For a user who is new to ReLIFE, the key idea is that the RSE is designed to support scenario comparison for policy and planning decisions rather than detailed building-by-building project execution. It is meant to help stakeholders compare alternative strategies and communicate expected impacts in a structured way.
+For users who are new to ReLIFE, the key idea is that the RSE is designed to support scenario comparison for policy and planning decisions rather than detailed building-by-building project execution. It is meant to help stakeholders compare alternative strategies and communicate expected impacts in a structured way.
 
 > [!IMPORTANT]
 > Current runtime status: the RSE is **not implemented as an analysis workflow yet**. The platform currently exposes a **landing page only** (with "Coming Soon" messaging). No RSE runtime API calls are executed in the current web UI.
@@ -18,6 +18,7 @@ What exists today in the web UI:
 - A public RSE landing page (`/strategy-explorer`)
 - Informational content about planned capabilities
 - A disabled "Coming Soon" call to action
+- The same current behavior for anonymous and signed-in users
 
 What does **not** exist yet in the current runtime path:
 
