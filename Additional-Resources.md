@@ -10,7 +10,7 @@ A Guide to financial instruments and schemes for energy renovation works has als
 Each financial scheme is presented as a factsheet with the following structure:
 * Short description
 * Target group
-*Renovation measures covered
+* Renovation measures covered
 * Advantages
 * Limitations
 * Tips
