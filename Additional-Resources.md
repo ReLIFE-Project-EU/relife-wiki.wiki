@@ -8,12 +8,12 @@ As part of the Financial Service, the ReLIFE platform offers additional resource
 
 A Guide to financial instruments and schemes for energy renovation works has also been produced as a user-friendly catalogue of existing financial instruments and schemes for deep renovation. This guide aims to provide a general overview on the most common schemes across the EU, based on information gathered from a mapping exercise of 10 different EU countries (Austria, Belgium, Cyprus, France, Germany, Greece, Ireland, Italy, Malta and Spain).
 Each financial scheme is presented as a factsheet with the following structure:
-* •Short description
-* •Target group
-* •Renovation measures covered
-* •Advantages
-* •Limitations
-* •Tips
+*Short description
+*Target group
+*Renovation measures covered
+* Advantages
+* Limitations
+* Tips
 
 
 **[Go To Top](#top)**
