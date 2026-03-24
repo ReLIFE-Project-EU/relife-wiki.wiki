@@ -73,21 +73,24 @@ ReLIFE Mapping of Financial Schemes and Mechanisms (pending to include link)
 
 ## Frequently Asked Questions
 
-Why does information on financial schemes become outdated quickly?
+**Why does information on financial schemes become outdated quickly?**
 Financial instruments, especially public schemes, are subject to:
 * Annual budget cycles
 * Policy changes by new governments
 * Fund exhaustion (first-come, first-served schemes)
 * Regulatory updates at EU and national levels
 This makes them inherently volatile. Nevertheless, even if specific instruments become outdated, the map remains a valuable tool for identifying the typical actors offering these types of schemes, who are likely to implement similar initiatives in the future.
-How often should I verify the information?
+
+**How often should I verify the information?**
 We recommend verifying information:
 * Before starting any application process
 * At least monthly for time-sensitive schemes
 * Whenever you identify a relevant opportunity
-What should I do if I find outdated information?
+
+**What should I do if I find outdated information?**
 Please contact the ReLIFE Consortium so we can update our database for other users.
-Can I rely solely on this database for my financial decisions?
+
+**Can I rely solely on this database for my financial decisions?**
 No. This database should be used as a starting point for research, not as the sole source of information for financial decisions.
 
 
