@@ -26,11 +26,12 @@ For Private Financial Instruments
 * Step 1: Identify relevant financial institutions in your target country from our database
 * Step 2: Visit the official websites of these institutions directly
 * Step 3: Verify:
- * Current availability of schemes
- * Updated terms and conditions
- * Application deadlines
- * Eligibility criteria
- * Contact information for further inquiries
+>  * Current availability of schemes
+>  * Updated terms and conditions
+>  * Application deadlines
+>  * Eligibility criteria
+>  * Contact information for further inquiries
+
 For Public Financial Instruments
 * Step 1: Locate the public scheme information in our database
 * Step 2: Visit the relevant government websites:
