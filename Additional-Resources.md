@@ -8,12 +8,12 @@ As part of the Financial Service, the ReLIFE platform offers additional resource
 
 A Guide to financial instruments and schemes for energy renovation works has also been produced as a user-friendly catalogue of existing financial instruments and schemes for deep renovation. This guide aims to provide a general overview on the most common schemes across the EU, based on information gathered from a mapping exercise of 10 different EU countries (Austria, Belgium, Cyprus, France, Germany, Greece, Ireland, Italy, Malta and Spain).
 Each financial scheme is presented as a factsheet with the following structure:
-•	Short description
-•	Target group
-•	Renovation measures covered
-•	Advantages
-•	Limitations
-•	Tips
+* •	Short description
+* •	Target group
+* •	Renovation measures covered
+* •	Advantages
+* •	Limitations
+* •	Tips
 
 
 **[Go To Top](#top)**
@@ -23,17 +23,17 @@ Each financial scheme is presented as a factsheet with the following structure:
 The ReLIFE database of public and private financial instruments available across 10 EU countries: Austria, Belgium, Cyprus, France, Germany, Greece, Ireland, Italy, Malta, and Spain), serves as a comprehensive reference point for financial instruments, but it's important to understand its nature and limitations before use.
 Due to the dynamic nature of financial policies and the rapid changes occurring at national and regional levels, the information provided in this database can become outdated quickly. Users must exercise due diligence by verifying all information through official channels.
 For Private Financial Instruments
-Step 1: Identify relevant financial institutions in your target country from our database
-Step 2: Visit the official websites of these institutions directly
-Step 3: Verify:
-•	Current availability of schemes
-•	Updated terms and conditions
-•	Application deadlines
-•	Eligibility criteria
-•	Contact information for further inquiries
+* Step 1: Identify relevant financial institutions in your target country from our database
+* Step 2: Visit the official websites of these institutions directly
+* Step 3: Verify:
+* * •	Current availability of schemes
+* * •	Updated terms and conditions
+* * •	Application deadlines
+* * •	Eligibility criteria
+* * •	Contact information for further inquiries
 For Public Financial Instruments
-Step 1: Locate the public scheme information in our database
-Step 2: Visit the relevant government websites:
+* Step 1: Locate the public scheme information in our database
+* Step 2: Visit the relevant government websites:
 
 | Country | Recommended Verification Channels | Links |
 | ------- | --------------------------------- |-------------------- |
@@ -49,12 +49,12 @@ Step 2: Visit the relevant government websites:
 | Spain | Autonomous community websites, provincial government portals |[National](https://administracion.gob.es/) [National](https://www.boe.es/) [Ministry](https://www.miteco.gob.es/) [Department](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias ) |
 
 
-Step 3: Verify:
-•	New deadlines and closing dates
-•	Current availability of funds
-•	Updated conditions and requirements
-•	Application procedures
-•	Supporting documentation needed
+* Step 3: Verify:
+* * •	New deadlines and closing dates
+* * •	Current availability of funds
+* * •	Updated conditions and requirements
+* * •	Application procedures
+* * •	Supporting documentation needed
 
 **[Go To Top](#top)**
 
