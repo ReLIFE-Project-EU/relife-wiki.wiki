@@ -8,8 +8,8 @@ As part of the Financial Service, the ReLIFE platform offers additional resource
 
 A Guide to financial instruments and schemes for energy renovation works has also been produced as a user-friendly catalogue of existing financial instruments and schemes for deep renovation. This guide aims to provide a general overview on the most common schemes across the EU, based on information gathered from a mapping exercise of 10 different EU countries (Austria, Belgium, Cyprus, France, Germany, Greece, Ireland, Italy, Malta and Spain).
 Each financial scheme is presented as a factsheet with the following structure:
-*Short description
-*Target group
+* Short description
+* Target group
 *Renovation measures covered
 * Advantages
 * Limitations
@@ -26,11 +26,11 @@ For Private Financial Instruments
 * Step 1: Identify relevant financial institutions in your target country from our database
 * Step 2: Visit the official websites of these institutions directly
 * Step 3: Verify:
-* * •	Current availability of schemes
-* * •	Updated terms and conditions
-* * •	Application deadlines
-* * •	Eligibility criteria
-* * •	Contact information for further inquiries
+* * Current availability of schemes
+* * Updated terms and conditions
+* * Application deadlines
+* * Eligibility criteria
+* * Contact information for further inquiries
 For Public Financial Instruments
 * Step 1: Locate the public scheme information in our database
 * Step 2: Visit the relevant government websites:
@@ -50,11 +50,11 @@ For Public Financial Instruments
 
 
 * Step 3: Verify:
-* * •	New deadlines and closing dates
-* * •	Current availability of funds
-* * •	Updated conditions and requirements
-* * •	Application procedures
-* * •	Supporting documentation needed
+* * New deadlines and closing dates
+* * Current availability of funds
+* * Updated conditions and requirements
+* * Application procedures
+* * Supporting documentation needed
 
 **[Go To Top](#top)**
 
@@ -74,16 +74,16 @@ ReLIFE Mapping of Financial Schemes and Mechanisms (pending to include link)
 
 Why does information on financial schemes become outdated quickly?
 Financial instruments, especially public schemes, are subject to:
-•	Annual budget cycles
-•	Policy changes by new governments
-•	Fund exhaustion (first-come, first-served schemes)
-•	Regulatory updates at EU and national levels
+* Annual budget cycles
+* Policy changes by new governments
+* Fund exhaustion (first-come, first-served schemes)
+* Regulatory updates at EU and national levels
 This makes them inherently volatile. Nevertheless, even if specific instruments become outdated, the map remains a valuable tool for identifying the typical actors offering these types of schemes, who are likely to implement similar initiatives in the future.
 How often should I verify the information?
 We recommend verifying information:
-•	Before starting any application process
-•	At least monthly for time-sensitive schemes
-•	Whenever you identify a relevant opportunity
+* Before starting any application process
+* At least monthly for time-sensitive schemes
+* Whenever you identify a relevant opportunity
 What should I do if I find outdated information?
 Please contact the ReLIFE Consortium so we can update our database for other users.
 Can I rely solely on this database for my financial decisions?
@@ -100,10 +100,10 @@ Please refer to the [How To Cite](https://github.com/ReLIFE-Project-EU/relife-wi
  
 ## Authors And Reviewers
  
-•	Camila Canelas (Ecoserveis)
-•	Joana Mundó (Ecoserveis)
-•	Irene Mata (Ecoserveis)
-•	Elisenda Clèries (Ecoserveis)
+* Camila Canelas (Ecoserveis)
+* Joana Mundó (Ecoserveis)
+* Irene Mata (Ecoserveis)
+* Elisenda Clèries (Ecoserveis)
 
  
 **[Go To Top](#top)**
