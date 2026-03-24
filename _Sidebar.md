@@ -47,3 +47,7 @@
 ### Developers Section
 
 * [Developers Section](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Developers-Section)
+
+### Additional Resources
+
+* [Additional Resources](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Additional-Resources)
