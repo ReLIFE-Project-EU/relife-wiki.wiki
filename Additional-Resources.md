@@ -51,11 +51,11 @@ For Public Financial Instruments
 
 
 * Step 3: Verify:
-* * New deadlines and closing dates
-* * Current availability of funds
-* * Updated conditions and requirements
-* * Application procedures
-* * Supporting documentation needed
+> * New deadlines and closing dates
+> * Current availability of funds
+> * Updated conditions and requirements
+> * Application procedures
+> * Supporting documentation needed
 
 **[Go To Top](#top)**
 
