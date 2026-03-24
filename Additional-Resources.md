@@ -43,9 +43,9 @@ Step 2: Visit the relevant government websites:
 | France  | Regional government sites, departmental portals|[Public service](https://www.service-public.fr/ ) [National](https://www.gouvernement.fr/) [Departmental](https://www.iledefrance.fr/) |
 | Germany  | Federal and State (Bundesland) government websites |[National](https://www.bundesregierung.de/) [National](https://www.bund.de/) [Departmental](https://www.bayern.de/) |
 | Greece  | Ministry websites, regional authority portals |[National](https://www.gov.gr/) [Ministry](https://www.ypes.gr/) [Departmental](https://www.patt.gov.gr/) |
-| Ireland  | Government departments, local authority websites |[National] (https://www.gov.ie/) [Ministry](https://www.citizensinformation.ie/) [Local](https://www.dublincity.ie/) |
-| Italy | Regional government sites, municipal portals |[National](https://www.gov.it/) [Regional](https://www.regioni.it/) [Regional(https://www.comune.roma.it/) |
-| Malta | Government portal, respective ministry websites |[National](https://www.gov.mt/) [Ministry](https://meae.gov.mt/) [Ministry(https://environment.gov.mt/) |
+| Ireland  | Government departments, local authority websites |[National](https://www.gov.ie/) [Ministry](https://www.citizensinformation.ie/) [Local](https://www.dublincity.ie/) |
+| Italy | Regional government sites, municipal portals |[National](https://www.gov.it/) [Regional](https://www.regioni.it/) [Regional](https://www.comune.roma.it/) |
+| Malta | Government portal, respective ministry websites |[National](https://www.gov.mt/) [Ministry](https://meae.gov.mt/) [Ministry](https://environment.gov.mt/) |
 | Spain | Autonomous community websites, provincial government portals |[National](https://administracion.gob.es/) [National](https://www.boe.es/) [Ministry](https://www.miteco.gob.es/) [Department](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias ) |
 
 
