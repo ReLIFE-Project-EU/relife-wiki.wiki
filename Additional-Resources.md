@@ -5,6 +5,7 @@
 As part of the Financial Service, the ReLIFE platform offers additional resources to facilitate users’ understanding on both the current situation of the renovation market across Europe and on existing financial instruments and mechanisms, and how to access them. 
  A market study was conducted, providing relevant insights into market opportunities and helping identify and assess a wide range of potential functionalities for the ReLIFE platform design. Moreover, through this market study it was possible to structure the platform according to the main target users for the Financial Service:
 
+![alt](<img width="886" height="380" alt="image" src="https://github.com/user-attachments/assets/ec372b2f-7e8d-4954-b86e-b908d2dfd042" />)
 
 A Guide to financial instruments and schemes for energy renovation works has also been produced as a user-friendly catalogue of existing financial instruments and schemes for deep renovation. This guide aims to provide a general overview on the most common schemes across the EU, based on information gathered from a mapping exercise of 10 different EU countries (Austria, Belgium, Cyprus, France, Germany, Greece, Ireland, Italy, Malta and Spain).
 Each financial scheme is presented as a factsheet with the following structure:
