@@ -7,7 +7,7 @@ As part of the Financial Service, the ReLIFE platform offers additional resource
 
 ![Main Target Users](https://github.com/ReLIFE-Project-EU/relife-wiki/blob/ecoserveis92-patch-1/Imatge%20RELIFE.png)
 
-A Guide to financial instruments and schemes for energy renovation works has also been produced as a user-friendly catalogue of existing financial instruments and schemes for deep renovation. This guide aims to provide a general overview on the most common schemes across the EU, based on information gathered from a mapping exercise of 10 different EU countries (Austria, Belgium, Cyprus, France, Germany, Greece, Ireland, Italy, Malta and Spain).
+A **Guide to financial instruments and schemes** for energy renovation works has also been produced as a user-friendly catalogue of existing financial instruments and schemes for deep renovation. This guide aims to provide a general overview on the most common schemes across the EU, based on information gathered from a mapping exercise of 10 different EU countries (Austria, Belgium, Cyprus, France, Germany, Greece, Ireland, Italy, Malta and Spain).
 Each financial scheme is presented as a factsheet with the following structure:
 * Short description
 * Target group
@@ -21,9 +21,10 @@ Each financial scheme is presented as a factsheet with the following structure:
 
 ## EU mapping of Financial Schemes
 
-The ReLIFE database of public and private financial instruments available across 10 EU countries: Austria, Belgium, Cyprus, France, Germany, Greece, Ireland, Italy, Malta, and Spain), serves as a comprehensive reference point for financial instruments, but it's important to understand its nature and limitations before use.
+The ReLIFE database of public and private financial instruments available across **10 EU countries**: Austria, Belgium, Cyprus, France, Germany, Greece, Ireland, Italy, Malta, and Spain), serves as a comprehensive reference point for financial instruments, but it's important to understand its nature and limitations before use.
 Due to the dynamic nature of financial policies and the rapid changes occurring at national and regional levels, the information provided in this database can become outdated quickly. Users must exercise due diligence by verifying all information through official channels.
-For Private Financial Instruments
+
+**For Private Financial Instruments**
 * Step 1: Identify relevant financial institutions in your target country from our database
 * Step 2: Visit the official websites of these institutions directly
 * Step 3: Verify:
@@ -33,7 +34,7 @@ For Private Financial Instruments
 >  * Eligibility criteria
 >  * Contact information for further inquiries
 
-For Public Financial Instruments
+**For Public Financial Instruments**
 * Step 1: Locate the public scheme information in our database
 * Step 2: Visit the relevant government websites:
 
