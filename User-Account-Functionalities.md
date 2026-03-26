@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The ReLIFE platform allows users ti explore the currently public parts of the web UI without creating an account first.
+The ReLIFE platform allows users to explore the currently public parts of the web UI without creating an account first.
 
 User accounts are optional and currently unlock portfolio management features that are not available to anonymous users.
 
