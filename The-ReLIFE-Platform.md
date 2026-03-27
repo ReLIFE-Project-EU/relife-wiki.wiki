@@ -2,7 +2,7 @@
 
 ## Introduction
 
-ReLIFE is an EU LIFE programme project developed to accelerate building energy renovation across Europe. The Platform is the web-based user interface that brings the ReLIFE Tools together in a single application and connects them to the underlying Services.
+The ReLIFE Platform is the web-based user interface that brings the ReLIFE Tools together in a single application and connects them to the underlying Services.
 
 The architecture follows a layered model:
 
