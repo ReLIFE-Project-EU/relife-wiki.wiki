@@ -91,6 +91,9 @@ Please refer to the [How To Cite](https://github.com/ReLIFE-Project-EU/relife-wi
 ## Authors And Reviewers
 
 - [Andrés García Mangas](https://github.com/agmangas) (CTIC)
+- Simon Pezzutto (EURAC Research) — Reviewer
+- [Nikolaus Diez](https://github.com/issoss) (TU Wien) — Reviewer
+- [Francesca Conselvan](https://github.com/francescaconselvan) (E-THINK) — Reviewer
 
 For further information, please check the [revisions page](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Developers-Section/_history) of this page.
 

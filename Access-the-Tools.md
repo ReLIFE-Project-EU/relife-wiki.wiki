@@ -43,6 +43,8 @@ Please refer to the [How To Cite](https://github.com/ReLIFE-Project-EU/relife-wi
 ## Authors And Reviewers
 
 - [Andrés García Mangas](https://github.com/agmangas) (CTIC)
+- Simon Pezzutto (EURAC Research) — Reviewer
+- Elisenda Clèries (ECOSERVEIS) — Reviewer
 
 For further information, please check the [revisions page](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Access-the-Tools/_history) of this page.
 
