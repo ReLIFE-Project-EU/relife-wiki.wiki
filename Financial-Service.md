@@ -116,6 +116,10 @@ The Risk Assessment Framework evaluates the uncertainty surrounding investment o
 
 This framework allows users to evaluate not only expected investment outcomes but also the likelihood of different scenarios, supporting informed and risk-aware decision-making. Funding options can be applied individually or in combination within the simulations to assess how different financing strategies affect both returns and risk.
 
+![ReLIFE Financial Service: component and data flow diagram](imgs/financial-service-overview.png)
+
+*Detailed view of the components of the methodological framework of ReLIFE Financial Service and the corresponding data flow from the user to the final results.*
+
 ---
 
 ### Data Requirements
@@ -138,30 +142,36 @@ Data required by the Financial Service is divided into two categories:
 
 ## How To Cite
 
-Write your content here
+Please refer to the [How To Cite](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Welcome-Page#how-to-cite) section on the Welcome Page.
 
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
 
-This wiki page was authored by the **Decision Support Systems Laboratory (DSS Lab)** at the **National Technical University of Athens (NTUA)**, as part of the ReLIFE project (Grant Agreement No. 101167067), co-funded by the European Union under the LIFE23-CET Programme.
+Authored by the **Decision Support Systems Laboratory (DSS Lab)** at the **National Technical University of Athens (NTUA)**.
+
+NTUA Team
+- [Evangelos Spiliotis](vspiliotis@epu.ntua.gr) 
+- Daniela Stoian
+- Dimitrios Avgoloupis
+- Efstathios Stamatopoulos
+
+Reviewers:
+-
+-
 
 **[Go To Top](#top)**
 
 ## License
 
-This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
-
-You are free to share and adapt this material for any purpose, provided appropriate credit is given to the authors and the ReLIFE project. The ReLIFE project has received funding from the European Union's LIFE programme under Grant Agreement No. 101167067.
+The ReLIFE open source projects are licensed under the [EUPL-1.2](https://eupl.eu/) license. Please check each repository for project-specific details.
 
 **[Go To Top](#top)**
 
 ## Acknowledgement
 
-This wiki page is based on the work carried out in the context of the ReLIFE project, which has received funding from the European Union's LIFE programme (LIFE-CET) under Grant Agreement No. 101167067.
+This work is carried out within the ReLIFE project and is co-funded by the European Union (CINEA) under Grant Agreement No. **101167067**.
 
-The content is derived from results produced by the ReLIFE Consortium, which consists of: EURAC, TUW, IEECP, ECOSERVEIS, e-think, REVOLVE, NTUA, and CTIC.
-
-Views and opinions expressed are those of the authors only and do not reflect those of the European Union or CINEA. Neither the European Union nor the granting authority can be held responsible for them.
+Co-funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or CINEA. Neither the European Union nor CINEA can be held responsible for them.
 
 **[Go To Top](#top)**

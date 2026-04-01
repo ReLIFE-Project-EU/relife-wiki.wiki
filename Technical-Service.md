@@ -41,6 +41,10 @@ Each Technical Sheet follows a structured template covering the following sectio
 
 This archive offers consistent and comprehensive technical information to homeowners, building managers, and engineers, facilitating the assessment and comparison of different renovation technologies.
 
+![ReLIFE Technical Sheets example](imgs/technical-sheets.png)
+
+*Example of XPS Technical Sheet*
+
 ---
 
 ### Multi-Criteria Decision Analysis (MCDA)
@@ -125,6 +129,10 @@ The Building Stock Analysis component supports public authorities, policymakers,
 
 Results should be interpreted as **indicative trends** guiding strategic decision-making, rather than as prescriptive recommendations for specific buildings.
 
+![ReLIFE Building Stock Analysis Framework: component and data flow diagram](imgs/building-stock-analysis-framework-overview.png)
+
+*Detailed view of the components of the Building Stock Analysis Framework and the corresponding data flow from the user to the final results.*
+
 ---
 
 ### Data Requirements
@@ -135,34 +143,28 @@ The Technical Service relies on three categories of data inputs:
 * **MCDA data** – Values for all evaluation criteria across the five pillars, sourced primarily from the Forecasting Service outputs and user inputs.
 * **Building Stock Analysis data** – Distribution of the national or regional building stock by construction period, typology, and climatic zone, complemented by statistical datasets from Eurostat and national censuses.
 
----
-
-### Demonstration
-
-An indicative demonstration was conducted using the **Greek residential building stock**, focusing on Single-Family Houses (SFHs) and Multi-Family Houses (MFHs) across different climatic zones and construction periods.
-
-**Example scenario – Moderate renovation path (2030 horizon):**
-
-* **Target**: 40% of SFHs built between 1946–1970 in Climate Zone B (~103,690 units, ~5.2% of the national stock)
-* **Renovation packages compared**:
-  * *Package 1 – Envelope Improvements*: 70 mm EPS wall insulation + replacement of existing windows with double-glazed units
-  * *Package 2 – System Replacement*: Installation of a 4 kW air-to-water heat pump
-* **Evaluation**: Performed using the financially oriented persona (Cost-Optimization Oriented)
-* **Result**: Package 1 outperformed Package 2 with a TOPSIS closeness score of **0.6746 vs 0.3254**, reflecting the higher financial attractiveness of envelope-focused measures. Package 2 would score higher under a comfort- or environment-oriented persona.
-
-The aggregated energy, financial, and environmental impacts of the winning package across the ~103,000 targeted buildings confirm the capability of the Technical Service to translate individual building analyses into large-scale, evidence-based renovation strategies.
 
 **[Go To Top](#top)**
 
 ## How To Cite
 
-Write your content here
+Please refer to the [How To Cite](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/Welcome-Page#how-to-cite) section on the Welcome Page.
 
 **[Go To Top](#top)**
 
-## Authors
+## Authors And Reviewers
 
-This wiki page was authored by the **Decision Support Systems Laboratory (DSS Lab)** at the **National Technical University of Athens (NTUA)**, as part of the ReLIFE project (Grant Agreement No. 101167067), co-funded by the European Union under the LIFE23-CET Programme.
+Authored by the **Decision Support Systems Laboratory (DSS Lab)** at the **National Technical University of Athens (NTUA)**.
+
+NTUA Team
+- [Evangelos Spiliotis](vspiliotis@epu.ntua.gr) 
+- Daniela Stoian
+- Dimitrios Avgoloupis
+- Efstathios Stamatopoulos
+
+Reviewers:
+-
+-
 
 **[Go To Top](#top)**
 
@@ -176,10 +178,8 @@ You are free to share and adapt this material for any purpose, provided appropri
 
 ## Acknowledgement
 
-This wiki page is based on the work carried out in the context of the ReLIFE project, which has received funding from the European Union's LIFE programme (LIFE-CET) under Grant Agreement No. 101167067.
+This work is carried out within the ReLIFE project and is co-funded by the European Union (CINEA) under Grant Agreement No. **101167067**.
 
-The content is derived from results produced by the ReLIFE Consortium, which consists of: EURAC, TUW, IEECP, ECOSERVEIS, e-think, REVOLVE, NTUA, and CTIC.
-
-Views and opinions expressed are those of the authors only and do not reflect those of the European Union or CINEA. Neither the European Union nor the granting authority can be held responsible for them.
+Co-funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or CINEA. Neither the European Union nor CINEA can be held responsible for them.
 
 **[Go To Top](#top)**
