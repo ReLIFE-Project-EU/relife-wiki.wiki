@@ -183,25 +183,11 @@ The service enables comprehensive scenario analysis through:
 - **Portfolio Analysis**: Multi-building performance assessment
 - **Climate Adaptation**: Future-proofing building investments
 
-## Future Development
-
-### Roadmap Items
-- **Machine Learning Integration**: Enhanced prediction capabilities
-- **Advanced Visualization**: 3D modeling and augmented reality
-- **Real-time Monitoring**: IoT sensor integration
-- **Blockchain Integration**: Energy trading and carbon credits
-
-### Research Directions
-- **Urban Scale Modeling**: District heating and cooling optimization
-- **Material Innovation**: New construction technologies evaluation
-- **Behavioral Analysis**: Occupant interaction patterns
-- **Circular Economy**: Material lifecycle and reuse assessment
-
 ---
 
 ## Authors and Reviewers
 
-**Developed by**: Decision Support Systems Laboratory (DSS Lab) at the National Technical University of Athens (NTUA)
+**Developed by**: Energy Efficient Building (EEB) Group of Eurac research (reference person: Antonucci Daniele - daniele.antonucci@eurac.edu
 
 **Core Team**:
 - Building Energy Simulation Specialists
@@ -209,9 +195,6 @@ The service enables comprehensive scenario analysis through:
 - Climate Science Researchers
 - Energy Policy Analysts
 
-## License
-
-The ReLIFE Forecasting Service is licensed under the **EUPL-1.2** license, ensuring open-source accessibility while maintaining intellectual property protection.
 
 ## Acknowledgement
 
