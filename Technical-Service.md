@@ -161,6 +161,7 @@ NTUA Team
 - Daniela Stoian
 - Dimitrios Avgoloupis
 - Efstathios Stamatopoulos
+- Sokratis Divolis
 
 Reviewers:
 -
