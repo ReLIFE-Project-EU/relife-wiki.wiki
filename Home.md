@@ -1,6 +1,6 @@
 # Welcome to the ReLIFE Wiki 👋
 
-> [!WARNING]
+> [!NOTE]
 > The ReLIFE platform is currently under active development. Some features may be incomplete or behave unexpectedly, and parts of this wiki may not yet reflect the latest state of the software. We apologise for any inconvenience and appreciate your patience as the project evolves.
 
 ## 📚 Wiki Introduction
