@@ -79,7 +79,7 @@ An Energy Service Company (ESCO) manages a portfolio of 60 social housing buildi
 
 ## Use Case 3: Regional Agency Modelling a Renovation Strategy
 
-**Tool:** [Renovation Strategy Explorer (RSE)](Tool-3) *(planned)*
+**Tool:** [Renovation Strategy Explorer (RSE)](Tool-3) 
 
 ### UC3 Context
 
