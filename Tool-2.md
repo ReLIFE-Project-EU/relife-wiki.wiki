@@ -11,7 +11,7 @@ In practice, the PRA supports decisions such as: Which buildings in the portfoli
 The current web UI provides a working PRA flow, but some advanced features from the target design are still in progress.
 
 > [!NOTE]
-> Current runtime behavior: the PRA draws on the Forecasting and Financial Services only. A mock MCDA service is registered but never called, so the Technical Service is not part of the active analysis path.
+> Current runtime behavior: the PRA draws on the Forecasting and Financial Services only. The Technical API is not integrated.
 
 ## Current Implementation Snapshot
 
@@ -21,8 +21,7 @@ The current web UI provides a working PRA flow, but some advanced features from 
 | Portfolio input                       | CSV import and manual entry supported          |
 | Forecasting integration               | Implemented in the portfolio analysis flow     |
 | Financial integration                 | Implemented in the portfolio analysis flow     |
-| Technical API integration             | Mock MCDA service registered but never called   |
-| MCDA / ranking backend integration    | Not wired to Technical API in current runtime  |
+| Technical API integration             | Not integrated                                 |
 | Renovation measure simulation support | Partial (envelope measures are the main supported path; some system scenarios are also analyzed) |
 
 ## Methodology (Current Runtime Workflow)
@@ -43,9 +42,6 @@ flowchart LR
 
 > [!NOTE]
 > Manual entry is available without signing in. Importing a CSV from saved portfolios uses the protected **My Portfolios** area and therefore requires authentication.
-
-> [!IMPORTANT]
-> The PRA draws on the Forecasting and Financial Services only. A mock MCDA service is registered but never called, so Technical-service-backed ranking is not part of the current PRA runtime.
 
 ## Sample run
 
@@ -111,13 +107,13 @@ The PRA currently provides portfolio analysis outputs based on the active Foreca
 | Portfolio progress tracking during analysis | Available                           |
 | Financial indicators and risk outputs       | Available                           |
 | Portfolio summary / comparison outputs      | Available                           |
-| Technical-service-backed MCDA ranking       | Not yet implemented in runtime path |
+| MCDA ranking (Technical API)                | Not available                       |
 
 ## Current Limitations
 
 - Renovation simulation support is partial in the current Forecasting API path.
 - Envelope measures are the main supported path for portfolio analysis.
-- Condensing boiler and air-water heat pump scenarios can be analyzed, but they do not feed a Technical-service ranking workflow because that ranking path is not active in PRA yet.
+- Condensing boiler and air-water heat pump scenarios can be analyzed, but MCDA ranking via the Technical API is not available.
 - Some financing schemes are visible but marked as "Coming Soon" and are not yet supported.
 
 ## Planned Enhancements
