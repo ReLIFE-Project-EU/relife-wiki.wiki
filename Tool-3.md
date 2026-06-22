@@ -40,28 +40,26 @@ Energy and emissions data come from a pre-computed cache of archetype-package re
 
 ## Methodology (Current Runtime Workflow)
 
-The RSE follows a four-step wizard:
+The RSE combines archetype counts, package choices, and a policy goal. It looks up energy and emissions data in a pre-computed cache, calls the Financial Service for financial indicators, and calculates package rankings in the browser. The Technical Service is not part of this runtime path.
 
 ```mermaid
 flowchart LR
-    A["Step 1<br/>Portfolio"] --> B["Step 2<br/>Goal"]
-    B --> C["Step 3<br/>Packages"]
-    C --> D["Step 4<br/>Results"]
+    A["Archetype counts,<br/>goal, and packages"] --> B["Pre-computed cache<br/>energy and emissions"]
+    B --> C["Financial Service<br/>financial indicators"]
+    B --> D["Browser-side<br/>package ranking"]
+    C --> D
+    D --> E["Results"]
 ```
-
-1. **Portfolio**: The user selects building archetypes by country, category, and archetype, and assigns a building count to each selection.
-2. **Goal**: The user chooses a renovation objective: financial (maximize buildings renovated within a budget), energy efficiency, or emission reduction.
-3. **Packages**: The user selects which renovation packages to compare. Four predefined packages are available: envelope, heat pump, boiler, and combined.
-4. **Results**: The workflow reads energy and emissions data from the pre-computed cache, calls the Financial Service for live financial indicators, and computes strategy rankings in the browser. The user reviews ranked strategies, score composition, per-package details, and comparison charts.
 
 ## Sample run
 
-A typical policy user starts from the [RSE entry page](https://relife.test.ctic.es/strategy-explorer) and selects **Start Strategy Analysis**.
+A policy user opens the [RSE entry page](https://relife.test.ctic.es/strategy-explorer), selects **Start Strategy Analysis**, and compares four packages for two archetype groups representing 55 buildings with energy efficiency as the goal.
 
-1. **Portfolio**: Add one or more available archetype rows and assign the number of buildings represented by each row.
-2. **Goal**: Choose the main objective, such as energy efficiency, and use the financial option only when a budget is available.
-3. **Packages**: Select two or more predefined renovation packages to compare.
-4. **Results**: Review the package ranking, the score composition, and the energy, emissions, and financial comparisons. The results reflect the selected archetypes and the published cache, not a live simulation of individual buildings.
+| Action | Example result |
+| ------ | -------------- |
+| Compare packages | The user compares envelope, heat-pump, boiler, and combined packages. |
+| Review the top-ranked option | In this example, the envelope package ranks first for the energy-efficiency goal. |
+| Review aggregate impact | The envelope package has an investment of about €1.51 million, annual primary-energy savings of about 7.8 GWh, and an annual emissions reduction of about 1,466 tCO₂. |
 
 ## Current Inputs
 
@@ -87,15 +85,6 @@ The RSE works with building-stock level inputs rather than individual-building d
 
 > [!NOTE]
 > Investment and maintenance figures are planning assumptions, not authoritative values. Authoritative cost data will come from ReLIFE service and data APIs in future releases.
-
-## User Workflow
-
-A typical RSE session:
-
-1. **Portfolio**: Select country, category, and archetype for each portfolio row, and assign a building count.
-2. **Goal**: Choose the primary objective (financial, energy efficiency or emission reduction). For the financial goal, set a maximum budget.
-3. **Packages**: Select one or more renovation packages to compare.
-4. **Results**: Run the analysis and review ranked strategies, score composition, per-package details and comparison views.
 
 ## Current Limitations
 

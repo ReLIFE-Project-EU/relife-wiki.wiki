@@ -26,31 +26,28 @@ The current web UI provides a working PRA flow, but some advanced features from 
 
 ## Methodology (Current Runtime Workflow)
 
-The PRA currently follows a four-step wizard:
+The PRA checks portfolio entries and matches eligible buildings to reference archetypes before analysing selected renovation measures. The Forecasting Service produces the energy results. The Financial Service produces financial indicators and risk results. The current PRA runtime does not use the Technical Service for ranking.
 
 ```mermaid
 flowchart LR
-    A["Step 1<br/>Building Portfolio"] --> B["Step 2<br/>Energy & Renovation"]
-    B --> C["Step 3<br/>Financing"]
-    C --> D["Step 4<br/>Results"]
+    A["Portfolio input"] --> B["Validation and<br/>archetype matching"]
+    B --> C["Forecasting Service<br/>energy analysis"]
+    C --> D["Financial Service<br/>indicators and risk"]
+    D --> E["Building and portfolio results"]
 ```
-
-1. **Building Portfolio**: Add buildings by CSV import or manual entry. The PRA validates each entry before analysis.
-2. **Energy & Renovation**: Select the currently supported renovation measures to evaluate across the portfolio.
-3. **Financing**: Select Equity or Debt and configure the financial parameters.
-4. **Results**: Run the portfolio analysis and review per-building and aggregated outputs. Entries that cannot be matched reliably are identified and do not contribute to the results.
 
 > [!NOTE]
 > Manual entry is available without signing in. Importing a CSV from saved portfolios uses the protected **My Portfolios** area and therefore requires authentication.
 
 ## Sample run
 
-A typical user opens the [PRA entry page](https://relife.test.ctic.es/portfolio-advisor) and selects **Start Portfolio Analysis**.
+A user opens the [PRA entry page](https://relife.test.ctic.es/portfolio-advisor), selects **Start Portfolio Analysis**, and analyses a small two-building portfolio using Equity financing.
 
-1. **Building Portfolio**: Add a small portfolio manually or upload a CSV with the required building information. Use entries that match the currently available reference archetypes.
-2. **Energy & Renovation**: Select supported renovation measures for the portfolio buildings.
-3. **Financing**: Choose Equity or Debt and enter the relevant financing assumptions.
-4. **Results**: Run the analysis and review energy and financial indicators for each building alongside a portfolio summary. If the system cannot reliably match a building to an archetype, the PRA displays a clear message so you can correct or remove that entry before using the portfolio results. You can select a building row to access detailed Monte Carlo simulation results, such as Net Present Value (NPV) and cash flow analysis.
+| Action | Example result |
+| ------ | -------------- |
+| Add and validate buildings | The PRA analyses the buildings that have a reliable archetype match. It flags unmatched entries so they can be corrected or removed. |
+| Select measures and financing | For one matched building, the selected renovation package has a capital cost of about €92,000. |
+| Review results | The same building has an estimated net present value of about €177,000 and a payback period of about 5 years. The building row also shows detailed financial risk and cash-flow information. |
 
 ## Input
 

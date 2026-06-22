@@ -24,28 +24,30 @@ The HRA brings together building inputs, renovation scenario evaluation, and fin
 
 ## Methodology (Current Runtime Workflow)
 
-The HRA currently follows a guided three-step wizard:
+The HRA matches the building information to a reference archetype. It then evaluates the baseline and selected renovation packages through the Forecasting and Financial Services. When at least two scenarios have complete energy and financial data, the Technical Service ranks them for the selected persona.
 
 ```mermaid
 flowchart LR
-    A["Step 1<br/>Building Information"] --> B["Step 2<br/>Energy & Renovation"]
-    B --> C["Step 3<br/>Results"]
+    A["Building information"] --> B["Archetype matching"]
+    B --> C["Forecasting Service<br/>baseline and packages"]
+    C --> D["Financial Service<br/>indicators and risk"]
+    C --> E["Technical Service<br/>persona ranking"]
+    D --> E
+    E --> F["Results"]
 ```
-
-1. **Building Information**: The user enters building details and the tool matches the building to a reference archetype.
-2. **Energy & Renovation**: The tool evaluates selected renovation measures using the current Forecasting integration and runs financial calculations through the Financial service integration.
-3. **Results**: The user compares scenarios, reviews energy and financial outputs, and can run persona-based ranking for supported scenarios through the Technical API.
 
 > [!IMPORTANT]
 > The HRA ranking step is a live Technical API integration. It ranks renovation scenarios that have complete financial and energy data, including envelope, system, and PV packages. Five KPI inputs remain interim placeholders while the broader integration expands.
 
 ## Sample run
 
-A typical homeowner starts from the [HRA entry page](https://relife.test.ctic.es/home-assistant) and selects **Start Renovation Planning**.
+A homeowner opens the [HRA entry page](https://relife.test.ctic.es/home-assistant), selects **Start Renovation Planning**, and enters a 125 m², two-storey home built before 1970.
 
-1. **Building Information**: Enter the location, building category, construction period, and basic size details for one home. The HRA matches the information to a reference archetype.
-2. **Energy & Renovation**: Review the baseline and choose a small set of supported renovation packages, such as a wall improvement and a more extensive package that also changes the heating system.
-3. **Results**: Compare the energy and financial results for the selected packages. When at least two scenarios have complete energy and financial data, select a persona to view the Technical API ranking. Use the result to compare options, not as a project-specific design or quotation.
+| Action | Example result |
+| ------ | -------------- |
+| Compare packages | The homeowner selects a wall-insulation package alongside other supported options. |
+| Review energy | In this example, annual energy needs fall from about 58 MWh to 39 MWh for the wall-insulation package. |
+| Review finance and ranking | The wall-insulation package has an estimated payback of about 5.6 years. When at least two scenarios have complete data, the homeowner can select a persona to compare the Technical Service ranking. |
 
 ## Input
 
@@ -101,7 +103,7 @@ These profiles are part of the live UI, but the ranking workflow may still evolv
 
 ## Current Limitations
 
-- Renovation simulation support is partial in the current Forecasting integration path. Envelope measures are the main supported path, though condensing boiler, air-water heat pump and PV scenarios can also be analyzed and ranked when complete financial and energy data is available.
+- Renovation simulation support is partial in the current Forecasting integration path. Envelope measures are the main supported path, though condensing boiler, air-water heat pump, and PV scenarios can also be analyzed and ranked when complete financial and energy data is available.
 - Solar thermal is visible in the UI but disabled and excluded from simulation and ranking.
 - The ranking step is a live Technical API integration, but five KPI inputs remain interim placeholders (window, solar thermal coverage, embodied carbon, GWP, thermal comfort humidity) while the broader integration expands.
 - Some cost fields may require explicit user input because of temporary backend or API limitations.
