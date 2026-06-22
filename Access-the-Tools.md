@@ -16,11 +16,7 @@ The ReLIFE platform offers three web-based tools for building energy renovation 
 
 The platform is web-based and works in any modern browser. No installation is required.
 
-The current public early-development instance of the ReLIFE Web UI is available at:
-
-**https://relife.test.ctic.es/**
-
-Open the link above in your browser to get started. The current public instance lets you access the HRA workflow and the PRA workflow entry point without an account, while the RSE is currently available as a public landing page only.
+The current public early-development instance of the [ReLIFE Web UI](https://relife.test.ctic.es/) is available in any modern browser. No installation or account is required to start an analysis.
 
 Some features require authentication. In the current web UI, signing in is needed for **My Portfolios**, where users can create portfolios, upload CSV files, manage stored files, and import those saved CSVs into the PRA workflow. For details, see [User Account Functionalities](User-Account-Functionalities).
 
@@ -28,9 +24,9 @@ Some features require authentication. In the current web UI, signing in is neede
 
 | Area | Anonymous access | Signed-in access |
 | ---- | ---------------- | ---------------- |
-| **HRA** | Full current workflow | Same workflow |
-| **PRA** | Workflow available, including manual portfolio entry | Same workflow, plus import from saved portfolio CSV files |
-| **RSE** | Public landing page only | Same current behavior |
+| **HRA** | Open the [HRA entry page](https://relife.test.ctic.es/home-assistant) and select **Start Renovation Planning** to use the 3-step workflow | Same workflow |
+| **PRA** | Open the [PRA entry page](https://relife.test.ctic.es/portfolio-advisor) and select **Start Portfolio Analysis** to use the 4-step workflow, including manual portfolio entry | Same workflow, plus import from saved portfolio CSV files |
+| **RSE** | Open the [RSE entry page](https://relife.test.ctic.es/strategy-explorer) and select **Start Strategy Analysis** to use the 4-step workflow. Analysis uses pre-computed archetype-package result matrices. | Same workflow |
 | **My Portfolios** | Not available | Available |
 
 > [!WARNING]

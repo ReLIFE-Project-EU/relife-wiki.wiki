@@ -6,77 +6,107 @@ The Renovation Strategy Explorer (RSE) is the ReLIFE tool intended for policymak
 
 Unlike the HRA and PRA, which focus on individual buildings or portfolios, the RSE is intended for strategic planning at a larger scale. Its goal is to help users explore how different renovation strategies could affect energy use, investment needs, and emissions across a city, region, or country.
 
-For users who are new to ReLIFE, the key idea is that the RSE is designed to support scenario comparison for policy and planning decisions rather than detailed building-by-building project execution. It is meant to help stakeholders compare alternative strategies and communicate expected impacts in a structured way.
+The RSE supports scenario comparison for policy and planning decisions, not detailed building-by-building project execution. It helps stakeholders compare alternative strategies and communicate expected impacts in a structured way.
 
 > [!IMPORTANT]
-> Current runtime status: the RSE is **not implemented as an analysis workflow yet**. The platform currently exposes a **landing page only** (with "Coming Soon" messaging). No RSE runtime API calls are executed in the current web UI.
+> Open the [RSE entry page](https://relife.test.ctic.es/strategy-explorer) and select **Start Strategy Analysis** to open the 4-step workflow. The interface is under active development: cost assumptions are temporary, and the package catalog covers an initial predefined set.
 
 ## Current Availability
 
-What exists today in the web UI:
+The RSE is available to anonymous and signed-in users. Open the [RSE entry page](https://relife.test.ctic.es/strategy-explorer) and select **Start Strategy Analysis** to begin the 4-step workflow.
 
-- A public RSE landing page (`/strategy-explorer`)
-- Informational content about planned capabilities
-- A disabled "Coming Soon" call to action
-- The same current behavior for anonymous and signed-in users
+The workflow runs as follows:
 
-What does **not** exist yet in the current runtime path:
+- Portfolio step: select building archetypes and assign building counts
+- Goal step: choose a renovation objective
+- Packages step: select renovation packages to compare
+- Results step: view ranked strategies and detailed comparisons
 
-- RSE data input forms
-- Interactive strategy workflow
-- Forecasting/Financial/Technical API orchestration for RSE
-- RSE results dashboards and exports
+Energy and emissions data come from a pre-computed cache of archetype-package result matrices. The workflow calculates financial indicators (NPV, IRR, ROI, payback) through live Financial API calls. The browser computes strategy rankings locally. The RSE does not call the Technical Service.
 
-## Planned Methodology (Target Design)
+> [!IMPORTANT]
+> Energy and emissions results come from pre-computed archetype-package matrices rather than live building simulation. Financial indicators come from live Financial API calls. The workflow does not support individual building-level inputs; it operates on archetype counts.
 
-The workflow below reflects the intended RSE direction based on D3.2 and design materials. It is **not** the current runtime behavior.
+## Current Implementation Snapshot
+
+| Area                                  | Current status                                                |
+| ------------------------------------- | ------------------------------------------------------------- |
+| RSE workflow                          | Available from the [RSE entry page](https://relife.test.ctic.es/strategy-explorer); select **Start Strategy Analysis** for the 4-step wizard |
+| Energy and emissions data             | Pre-computed archetype-package cache                          |
+| Financial integration                 | Live Financial API calls (risk assessment, NPV, IRR, ROI, payback) |
+| Technical API integration             | Not called; rankings computed in the browser                  |
+| Package catalog                       | Predefined set (envelope, heat pump, boiler, combined)        |
+| Cost assumptions                      | Temporary planning values, not authoritative                  |
+
+## Methodology (Current Runtime Workflow)
+
+The RSE follows a four-step wizard:
 
 ```mermaid
 flowchart LR
-    A[User selects<br/>country/region] --> B[Technical Service<br/>analyzes building stock]
-    B --> C[Forecasting Service<br/>simulates measures]
-    C --> D[Financial Service<br/>calculates indicators]
-    D --> E[Technical Service<br/>synthesizes results]
-    E --> F[/Regional projections<br/>& visualizations/]
+    A["Step 1<br/>Portfolio"] --> B["Step 2<br/>Goal"]
+    B --> C["Step 3<br/>Packages"]
+    C --> D["Step 4<br/>Results"]
 ```
 
-## Planned Inputs (Future)
+1. **Portfolio**: The user selects building archetypes by country, category, and archetype, and assigns a building count to each selection.
+2. **Goal**: The user chooses a renovation objective: financial (maximize buildings renovated within a budget), energy efficiency, or emission reduction.
+3. **Packages**: The user selects which renovation packages to compare. Four predefined packages are available: envelope, heat pump, boiler, and combined.
+4. **Results**: The workflow reads energy and emissions data from the pre-computed cache, calls the Financial Service for live financial indicators, and computes strategy rankings in the browser. The user reviews ranked strategies, score composition, per-package details, and comparison charts.
 
-The RSE is expected to work with building-stock level inputs rather than individual-building definitions. Planned configuration inputs may include:
+## Sample run
 
-| Planned parameter         | Description                              |
-| ------------------------- | ---------------------------------------- |
-| Country / Region          | Geographic scope of the analysis         |
-| Renovation target volume  | Share or number of buildings to renovate |
-| Time horizon              | Target horizon for the strategy          |
-| Intervention distribution | Phasing of renovation measures over time |
+A typical policy user starts from the [RSE entry page](https://relife.test.ctic.es/strategy-explorer) and selects **Start Strategy Analysis**.
 
-These inputs and their exact UI representation are subject to change during implementation.
+1. **Portfolio**: Add one or more available archetype rows and assign the number of buildings represented by each row.
+2. **Goal**: Choose the main objective, such as energy efficiency, and use the financial option only when a budget is available.
+3. **Packages**: Select two or more predefined renovation packages to compare.
+4. **Results**: Review the package ranking, the score composition, and the energy, emissions, and financial comparisons. The results reflect the selected archetypes and the published cache, not a live simulation of individual buildings.
 
-## Planned Outputs (Future)
+## Current Inputs
 
-The RSE is expected to provide aggregated policy-oriented outputs such as:
+The RSE works with building-stock level inputs rather than individual-building definitions.
 
-| Planned output            | Description                                        |
-| ------------------------- | -------------------------------------------------- |
-| Investment requirements   | Aggregate capital needs by strategy/scenario       |
-| Energy savings            | Energy reduction estimates at building-stock level |
-| Emissions impact          | CO2-related projections and comparisons            |
-| EPC distribution trends   | Changes in EPC classes across the stock            |
-| Strategy comparison views | Side-by-side comparison of policy scenarios        |
+| Input                         | Description                                                        |
+| ----------------------------- | ------------------------------------------------------------------ |
+| Country / Category / Archetype | Building archetype selection per portfolio row                    |
+| Building count                | Number of buildings assigned to each archetype                     |
+| Renovation goal               | Financial (with budget), energy efficiency, or emission reduction |
+| Package selection             | One or more predefined renovation packages to compare              |
+
+## Current Outputs
+
+| Output                | Description                                                       |
+| --------------------- | ---------------------------------------------------------------- |
+| Strategy rankings     | Ranked renovation packages based on the selected goal            |
+| Score composition     | Breakdown of how each package scores across criteria             |
+| Per-package results   | Detailed energy, emissions, and financial indicators per package |
+| Comparison charts     | Visual comparison of strategies across metrics                   |
+| Comparison table      | Side-by-side numerical comparison of packages                    |
+| Energy tariff panel   | Tariff context for the financial calculations                    |
 
 > [!NOTE]
-> None of the outputs above are currently generated by the RSE route in the live web UI runtime. They are documented here as planned functionality.
+> Investment and maintenance figures are planning assumptions, not authoritative values. Authoritative cost data will come from ReLIFE service and data APIs in future releases.
 
-## Planned User Workflow (Future)
+## User Workflow
 
-Once implemented, a typical RSE session is expected to include:
+A typical RSE session:
 
-1. Select geographic scope (country/region).
-2. Configure renovation strategy assumptions.
-3. Review building-stock baseline analysis.
-4. Compare strategy scenarios and projected impacts.
-5. Export results for policy communication and planning.
+1. **Portfolio**: Select country, category, and archetype for each portfolio row, and assign a building count.
+2. **Goal**: Choose the primary objective (financial, energy efficiency or emission reduction). For the financial goal, set a maximum budget.
+3. **Packages**: Select one or more renovation packages to compare.
+4. **Results**: Run the analysis and review ranked strategies, score composition, per-package details and comparison views.
+
+## Current Limitations
+
+- Energy and emissions results come from pre-computed archetype-package matrices, not live building simulation. If no published cache version exists, the workflow returns empty or unavailable results.
+- Individual building-level inputs are not supported. The workflow operates on archetype counts.
+- Cost assumptions are temporary planning values, not authoritative.
+- The package catalog covers a predefined initial set. User-composed packages are not yet supported.
+
+## Planned Enhancements
+
+The RSE target design in D3.2 includes broader inputs (renovation target volumes, time horizons, intervention phasing), user-composed packages, and authoritative cost data from ReLIFE service and data APIs. These remain planned and are subject to change during development.
 
 ## How To Cite
 

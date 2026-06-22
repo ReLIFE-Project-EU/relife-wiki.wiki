@@ -8,8 +8,6 @@ In plain terms, this tool helps you explore renovation options for one home (or 
 
 The HRA brings together building inputs, renovation scenario evaluation, and financial results in one guided workflow. It lets users test supported renovation measures, compare scenarios side by side, and review decision-support ranking in a format that is easier to understand than raw technical calculations.
 
-The current web UI provides a usable HRA workflow, but some parts of the target design are still under development.
-
 > [!NOTE]
 > Current runtime behavior: the HRA uses real Forecasting, Financial, and Technical API integrations in the active user flow. Forecasting and Financial APIs power the core calculations, and the decision-support ranking step calls the Technical API.
 
@@ -31,7 +29,7 @@ The HRA currently follows a guided three-step wizard:
 ```mermaid
 flowchart LR
     A["Step 1<br/>Building Information"] --> B["Step 2<br/>Energy & Renovation"]
-    B --> C["Step 3<br/>Results & Decision Support"]
+    B --> C["Step 3<br/>Results"]
 ```
 
 1. **Building Information**: The user enters building details and the tool matches the building to a reference archetype.
@@ -39,7 +37,15 @@ flowchart LR
 3. **Results**: The user compares scenarios, reviews energy and financial outputs, and can run persona-based ranking for supported scenarios through the Technical API.
 
 > [!IMPORTANT]
-> The HRA ranking step is a live Technical API integration, but it still focuses on the currently evaluated envelope packages and some KPI inputs remain interim while the broader integration is being expanded.
+> The HRA ranking step is a live Technical API integration. It ranks renovation scenarios that have complete financial and energy data, including envelope, system, and PV packages. Five KPI inputs remain interim placeholders while the broader integration expands.
+
+## Sample run
+
+A typical homeowner starts from the [HRA entry page](https://relife.test.ctic.es/home-assistant) and selects **Start Renovation Planning**.
+
+1. **Building Information**: Enter the location, building category, construction period, and basic size details for one home. The HRA matches the information to a reference archetype.
+2. **Energy & Renovation**: Review the baseline and choose a small set of supported renovation packages, such as a wall improvement and a more extensive package that also changes the heating system.
+3. **Results**: Compare the energy and financial results for the selected packages. When at least two scenarios have complete energy and financial data, select a persona to view the Technical API ranking. Use the result to compare options, not as a project-specific design or quotation.
 
 ## Input
 
@@ -79,7 +85,7 @@ The HRA currently provides scenario comparison and decision-support outputs in t
 | EPC-related outputs / comparisons                                      | Available in the HRA results workflow               |
 | Financial indicators (for example ROI/NPV/IRR/payback-related outputs) | Available through Financial API integration         |
 | Financial risk assessment outputs                                      | Available through Financial API integration         |
-| Persona-based ranking / recommendation ordering                        | Available through the Technical API for supported envelope scenarios |
+| Persona-based ranking / recommendation ordering                        | Available through the Technical API for eligible scenarios with complete energy and financial data |
 
 ### Personas (Current UI Ranking)
 
@@ -93,19 +99,12 @@ The HRA currently exposes three ranking profiles in the decision-support step:
 
 These profiles are part of the live UI, but the ranking workflow may still evolve as the Technical integration expands.
 
-## Current Limitations (Important)
+## Current Limitations
 
-- Renovation simulation support is partial in the current Forecasting integration path.
-- The current comparison and ranking workflow is centered on envelope packages.
-- Condensing boiler and air-water heat pump scenarios can be analyzed, but they are excluded from the current ranking step.
-- PV and solar thermal options are visible in the UI but are still excluded from analysis.
-- Some Technical API criteria still rely on interim inputs while the broader integration is being expanded.
-
-## Steps (How to Use the Current HRA)
-
-1. **Building Information**: Enter location and basic building characteristics to match a reference archetype.
-2. **Energy & Renovation**: Review baseline performance, select supported renovation measures, and configure financial assumptions.
-3. **Results**: Compare scenarios, review energy and financial outputs, and optionally run persona-based ranking for supported envelope packages.
+- Renovation simulation support is partial in the current Forecasting integration path. Envelope measures are the main supported path, though condensing boiler, air-water heat pump and PV scenarios can also be analyzed and ranked when complete financial and energy data is available.
+- Solar thermal is visible in the UI but disabled and excluded from simulation and ranking.
+- The ranking step is a live Technical API integration, but five KPI inputs remain interim placeholders (window, solar thermal coverage, embodied carbon, GWP, thermal comfort humidity) while the broader integration expands.
+- Some cost fields may require explicit user input because of temporary backend or API limitations.
 
 ## Planned Enhancements
 

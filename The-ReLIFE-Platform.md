@@ -31,9 +31,9 @@ Current implementation status in the web UI:
 
 | Tool | Current availability |
 | ---- | -------------------- |
-| **HRA** | Live guided workflow |
-| **PRA** | Live guided workflow |
-| **RSE** | Landing page only, with "Coming Soon" messaging |
+| **HRA** | Open the [HRA entry page](https://relife.test.ctic.es/home-assistant), then select **Start Renovation Planning** for the 3-step workflow: Building Information, Energy & Renovation, and Results. Uses Forecasting, Financial, and Technical Services. |
+| **PRA** | Open the [PRA entry page](https://relife.test.ctic.es/portfolio-advisor), then select **Start Portfolio Analysis** for the 4-step workflow: Building Portfolio, Energy & Renovation, Financing, and Results. Uses Forecasting and Financial Services. |
+| **RSE** | Open the [RSE entry page](https://relife.test.ctic.es/strategy-explorer), then select **Start Strategy Analysis** for the 4-step workflow: Portfolio, Goal, Packages, and Results. Energy and emissions data come from pre-computed archetype-package matrices; financial indicators come from live Financial API calls. |
 
 See the individual tool pages for detailed workflows, inputs, outputs, and current limitations.
 
@@ -56,9 +56,9 @@ graph LR
 
 The current web UI does not use all three Services in the same way for every Tool:
 
-- **HRA** currently uses the Forecasting, Financial, and Technical Services in its active flow.
-- **PRA** currently uses the Forecasting and Financial Services in its active flow. Technical-service-backed ranking is planned but not active yet.
-- **RSE** does not yet run an analysis workflow in the current platform instance.
+- **HRA** runs a 3-step workflow that uses the Forecasting, Financial and Technical Services.
+- **PRA** runs a 4-step workflow that uses the Forecasting and Financial Services. Technical-service-backed ranking is planned but not active yet.
+- **RSE** runs a 4-step workflow that reads energy and emissions data from a pre-computed archetype-package cache, calls the Financial Service for live financial indicators, and computes strategy rankings in the browser without calling the Technical Service.
 
 ## How To Cite
 
