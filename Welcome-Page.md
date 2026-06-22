@@ -31,12 +31,13 @@ The wiki is structured in the following sections — click any item to jump to t
 - [Home](wiki) — Wiki introduction and navigational hub.  
 - **Wiki Introduction**
   - [[Welcome Page]]
+- **Data**
   - [[Baseline Reference Data]]
-  - [[Measured & Observed Data]] 
+  - [[Measured & Observed Data]]
 - **General Functionalities**
   - [[The ReLIFE Platform]]  
   - [[Access the Tools]]  
-  - [[User Account functionalities]]  
+  - [[User Account Functionalities]]  
 - **ReLIFE Tools**  
   - [Home Renovation Assistant (HRA)](./Tool-1)
   - [Portfolio Renovation Advisor (PRA)](./Tool-2)
@@ -49,8 +50,10 @@ The wiki is structured in the following sections — click any item to jump to t
 - **How to use the ReLIFE Tool** 
   - [[Use Cases]]
   - [[Guidelines]]
-- [Learning Center - Training Material](Training-Material)
-- [[Developers Section]] — APIs, data schemas, deployment and contribution notes.
+- **Learning Center**
+  - [[Training Material]]
+- **Developers Section**
+  - [[Developers Section]]
 
 ---
 
