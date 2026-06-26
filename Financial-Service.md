@@ -1,10 +1,5 @@
-<<<<<<< HEAD
----
-title: "{Financial Service}"
----
-=======
 # Financial Service
->>>>>>> 68a1c8eaf7115d9e292915662c02136c8d074971
+
 
 ## Introduction
 
@@ -17,6 +12,16 @@ Due to its broad, general-purpose application, the Financial Service serves all 
 **[Go To Top](#top)**
 
 ## Sections
+
+### Used by
+
+The Financial Service is currently used by the following ReLIFE tools:
+
+| Tool    | Status     | Use of the Financial Service                                                                                                   |
+| ------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| **HRA** | **Active** | Used for financial indicators and risk-related outputs, including ARV, risk indicators, NPV, IRR, ROI, and payback period.     |
+| **PRA** | **Active** | Used for risk and investment-related outputs.                                                                                  |
+| **RSE** | **Active** | Called live in the RSE workflow to support investment feasibility assessment. Only the Forecasting Service results are cached. |
 
 ### Funding Options
 
@@ -158,8 +163,8 @@ NTUA Team
 - Sokratis Divolis
 
 Reviewers:
--
--
+- Simon Pezzutto (EURAC Research) — Reviewer
+- Antonucci Daniele - daniele.antonucci@eurac.edu
 
 **[Go To Top](#top)**
 
