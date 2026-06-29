@@ -17,7 +17,7 @@ The service is organised into three interconnected components:
 ## Sections
 
 ### Used by
-### Used by
+
 
 The Technical Service is currently used by the following ReLIFE tools:
 
@@ -26,7 +26,7 @@ The Technical Service is currently used by the following ReLIFE tools:
 | **HRA** | **Active**     | Used for persona-based ranking of renovation measures through the MCDA/TOPSIS methodology.                                  |
 | **PRA** | **Not active** | The Technical Service is not currently used in the PRA workflow. |
 | **RSE** | **Not active** | The Technical Service is not currently used in the RSE workflow. |
-                                               |
+                                               
 
 ### Technical Sheets
 
