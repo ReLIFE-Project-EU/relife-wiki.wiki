@@ -176,9 +176,9 @@ NTUA Team
 - Sokratis Divolis
 
 Reviewers:
-- Simon Pezzutto (EURAC Research) — Reviewer
-- Patrick Thöni (EURAC Research) — Reviewer
-- Antonucci Daniele (EURAC Research) — Reviewer
+- Simon Pezzutto (EURAC Research) 
+- Patrick Thöni (EURAC Research) 
+- Antonucci Daniele (EURAC Research) 
 
 **[Go To Top](#top)**
 
