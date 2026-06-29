@@ -57,13 +57,6 @@ The wiki is structured in the following sections — click any item to jump to t
 
 ---
 
-### How to link pages in this GitHub Wiki
-
-Use one of these simple approaches:
-
-1. **Wikilink (recommended)**  
-   ```markdown
-   [[Page Title]]
  
 ## How To Cite
 
@@ -89,11 +82,19 @@ If you use the ReLIFE platform or reference the project in your work, please cit
  
 ## Authors And Reviewers
  
-Write your content here
+Eurac Team
+- [Patrick Thöni](pthoeni@eurac.edu) 
+- Simon Pezzutto
+
+Reviewers:
+- Giulia Conforto
+- Andrea Frank-Stocker
   
 ## License
  
-Write your content here
+This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt this material for any purpose, provided appropriate credit is given to the authors and the ReLIFE project. The ReLIFE project has received funding from the European Union's LIFE programme under Grant Agreement No. 101167067.
   
 ## Acknowledgement
 
