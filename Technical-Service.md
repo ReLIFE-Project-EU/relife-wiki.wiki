@@ -177,7 +177,8 @@ NTUA Team
 
 Reviewers:
 - Simon Pezzutto (EURAC Research) — Reviewer
-- Antonucci Daniele - daniele.antonucci@eurac.edu
+- Patrick Thöni (EURAC Research) — Reviewer
+- Antonucci Daniele (EURAC Research) — Reviewer
 
 **[Go To Top](#top)**
 
