@@ -18,7 +18,6 @@ The service is organised into three interconnected components:
 
 ### Used by
 
-
 The Technical Service is currently used by the following ReLIFE tools:
 
 | Tool    | Status         | Use of the Technical Service                                                                                                |
@@ -26,7 +25,6 @@ The Technical Service is currently used by the following ReLIFE tools:
 | **HRA** | **Active**     | Used for persona-based ranking of renovation measures through the MCDA/TOPSIS methodology.                                  |
 | **PRA** | **Not active** | The Technical Service is not currently used in the PRA workflow. |
 | **RSE** | **Not active** | The Technical Service is not currently used in the RSE workflow. |
-                                               
 
 ### Technical Sheets
 
@@ -176,9 +174,8 @@ NTUA Team
 - Sokratis Divolis
 
 Reviewers:
-- Simon Pezzutto (EURAC Research) 
-- Patrick Thöni (EURAC Research) 
-- Antonucci Daniele (EURAC Research) 
+- Simon Pezzutto (EURAC Research) — Reviewer
+- Antonucci Daniele - daniele.antonucci@eurac.edu
 
 **[Go To Top](#top)**
 
