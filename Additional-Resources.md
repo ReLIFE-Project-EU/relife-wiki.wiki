@@ -62,8 +62,8 @@ Due to the dynamic nature of financial policies and the rapid changes occurring 
 **[Go To Top](#top)**
 
 ## Related publications
-D5.1 - Market study and tailoring recommendations
-D5.2 - Guide to financial instruments and schemes for energy renovation
+* D5.1 - Market study and tailoring recommendations
+* D5.2 - Guide to financial instruments and schemes for energy renovation
 
 **[Go To Top](#top)**
 
