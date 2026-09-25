@@ -110,8 +110,10 @@ Please refer to the [How To Cite](https://github.com/ReLIFE-Project-EU/relife-wi
 * Joana Mundó (Ecoserveis)
 * Irene Mata (Ecoserveis)
 * Elisenda Clèries (Ecoserveis)
-- Simon Pezzutto (EURAC Research) — Reviewer
-- Stathis Stamatopoulos (NTUA) — Reviewer
+* Simon Pezzutto (EURAC Research) — Reviewer
+* Filippo Beltrami (EURAC Research) — Reviewer
+* Patrick Thöni (EURAC Research) — Reviewer
+* Stathis Stamatopoulos (NTUA) — Reviewer
 
 For further information, please check the [revisions page](https://github.com/ReLIFE-Project-EU/relife-wiki/wiki/The-ReLIFE-Platform/_history) of this page.
  
